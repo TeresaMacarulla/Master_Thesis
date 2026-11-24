@@ -1,0 +1,126 @@
+Current local time and date: Tue Nov 24 18:40:48 2026
+[  NORMAL ]  Importing BANDI-60 materials from HDF5...
+[  NORMAL ]  Creating pin-cell universes...
+[  NORMAL ]  Creating five BANDI-60 Pyrex assembly types...
+[  NORMAL ]  Creating BANDI-60 OpenMOC geometry...
+[  NORMAL ]  Set global axial mesh of width 240.0000 cm
+[  NORMAL ]  Initializing flat source regions...
+[  NORMAL ]  BANDI-60 geometry: 52 FAs; FA counts = 5%:8, 10%:12, 25%:16,
+[  NORMAL ]  ...  35%:12, 40%:4
+[  NORMAL ]  Each FA: 240 fuel pins, 24 Pyrex pins, 24 guide tubes, 1
+[  NORMAL ]  ...  instrument tube
+[  NORMAL ]  Pin pitch = 1.260 cm; FA pitch = 21.500 cm; active height = 200.0 c
+[  NORMAL ]  Initializing the track generator...
+[  NORMAL ]  CPUs on rank 0 process: 0 2 4 6 
+[  NORMAL ]  Initializing 2D tracks...
+[  NORMAL ]  Initializing 2D tracks reflections...
+[  NORMAL ]  Initializing 2D tracks array...
+[  NORMAL ]  Initializing 3D tracks...
+[  NORMAL ]  RMS polar angle correction 0.893720 %
+[  NORMAL ]  Max polar angle correction 0.893720 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 0.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 10.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 20.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 30.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 40.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 50.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 60.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 70.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 80.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 90.36 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 100.00 %
+[  NORMAL ]  3D Tracks in domain: 41160
+[  NORMAL ]  Ray tracing for axially extruded track segmentation...
+[  NORMAL ]  Progress Segmenting 2D Tracks: 0.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 10.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 20.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 30.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 40.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 50.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 60.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 70.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 80.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 90.36 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 100.00 %
+[  NORMAL ]  Initializing FSRs axially...
+[  NORMAL ]  Initializing 3D FSRs in axially extruded regions...
+[  NORMAL ]  Progress initializing 3D FSRs: 0.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 10.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 20.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 30.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 40.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 50.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 60.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 70.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 80.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 90.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 100.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 0.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 10.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 20.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 30.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 40.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 50.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 60.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 70.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 80.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 90.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 100.00 %
+[  NORMAL ]  Finished initializing 3D FSRs
+[  NORMAL ]  Initializing FSR lookup vectors
+[  NORMAL ]  Total number of FSRs 99177
+[  NORMAL ]  Initializing MOC eigenvalue solver...
+[  NORMAL ]  Initializing solver arrays...
+[  NORMAL ]  Splitting segments since the maximum optical length in the domain is 141.144485 and the maximum supported by the
+[  NORMAL ]  ...  exponential evaluator is 100.000000.
+[  NORMAL ]  Max boundary angular flux storage per domain =   4.61 MB
+[  NORMAL ]  Max scalar flux storage per domain =   5.55 MB
+[  NORMAL ]  Max source storage per domain =   2.78 MB
+[  NORMAL ]  Number of azimuthal angles = 4
+[  NORMAL ]  Azimuthal ray spacing = 2.500000
+[  NORMAL ]  Number of polar angles = 2
+[  NORMAL ]  Z-spacing = 5.000000
+[  NORMAL ]  Source type = Flat
+[  NORMAL ]  MOC transport undamped
+[  NORMAL ]  CMFD acceleration: OFF
+[  NORMAL ]  Using 4 threads
+[  NORMAL ]  Computing the eigenvalue...
+[  NORMAL ]  Iteration 0:  k_eff = 0.815097   res = 3.229E-02  delta-k (pcm) = -18490 D.R. = 0.0323
+[  NORMAL ]  Iteration 1:  k_eff = 0.750284   res = 2.239E-02  delta-k (pcm) = -6481 D.R. = 0.6934
+[  NORMAL ]  Iteration 2:  k_eff = 0.714154   res = 2.080E-02  delta-k (pcm) = -3613 D.R. = 0.9291
+[  NORMAL ]  Iteration 3:  k_eff = 0.689017   res = 1.915E-02  delta-k (pcm) = -2513 D.R. = 0.9204
+[  NORMAL ]  Iteration 4:  k_eff = 0.669061   res = 1.732E-02  delta-k (pcm) = -1995 D.R. = 0.9045
+[  NORMAL ]  Iteration 5:  k_eff = 0.652142   res = 1.544E-02  delta-k (pcm) = -1691 D.R. = 0.8915
+[  NORMAL ]  Iteration 6:  k_eff = 0.637602   res = 1.354E-02  delta-k (pcm) = -1453 D.R. = 0.8768
+[  NORMAL ]  Iteration 7:  k_eff = 0.625392   res = 1.162E-02  delta-k (pcm) = -1221 D.R. = 0.8586
+[  NORMAL ]  Iteration 8:  k_eff = 0.615654   res = 9.730E-03  delta-k (pcm) = -973 D.R. = 0.8371
+[  NORMAL ]  Iteration 9:  k_eff = 0.608536   res = 7.925E-03  delta-k (pcm) = -711 D.R. = 0.8144
+[  NORMAL ]  Iteration 10:  k_eff = 0.604110   res = 6.304E-03  delta-k (pcm) = -442 D.R. = 0.7954
+[  NORMAL ]  Iteration 11:  k_eff = 0.602355   res = 4.993E-03  delta-k (pcm) = -175 D.R. = 0.7922
+[  NORMAL ]  Iteration 12:  k_eff = 0.603165   res = 4.133E-03  delta-k (pcm) = 80 D.R. = 0.8276
+[  NORMAL ]  Iteration 13:  k_eff = 0.606361   res = 3.791E-03  delta-k (pcm) = 319 D.R. = 0.9174
+[  NORMAL ]  Iteration 14:  k_eff = 0.611718   res = 3.865E-03  delta-k (pcm) = 535 D.R. = 1.0196
+[  NORMAL ]  Iteration 15:  k_eff = 0.618978   res = 4.143E-03  delta-k (pcm) = 725 D.R. = 1.0717
+[  NORMAL ]  Iteration 16:  k_eff = 0.627872   res = 4.454E-03  delta-k (pcm) = 889 D.R. = 1.0753
+[  NORMAL ]  Iteration 17:  k_eff = 0.638132   res = 4.716E-03  delta-k (pcm) = 1025 D.R. = 1.0588
+[  NORMAL ]  Iteration 18:  k_eff = 0.649497   res = 4.899E-03  delta-k (pcm) = 1136 D.R. = 1.0388
+[  NORMAL ]  Iteration 19:  k_eff = 0.661727   res = 5.002E-03  delta-k (pcm) = 1222 D.R. = 1.0211
+[  NORMAL ]  Iteration 20:  k_eff = 0.674598   res = 5.037E-03  delta-k (pcm) = 1287 D.R. = 1.0068
+[  NORMAL ]  Iteration 21:  k_eff = 0.687913   res = 5.016E-03  delta-k (pcm) = 1331 D.R. = 0.9959
+[  NORMAL ]  Iteration 22:  k_eff = 0.701497   res = 4.955E-03  delta-k (pcm) = 1358 D.R. = 0.9879
+[  NORMAL ]  Iteration 23:  k_eff = 0.715199   res = 4.866E-03  delta-k (pcm) = 1370 D.R. = 0.9820
+[  NORMAL ]  Iteration 24:  k_eff = 0.728892   res = 4.759E-03  delta-k (pcm) = 1369 D.R. = 0.9780
+[  NORMAL ]  Iteration 25:  k_eff = 0.742468   res = 4.641E-03  delta-k (pcm) = 1357 D.R. = 0.9752
+[  NORMAL ]  Iteration 26:  k_eff = 0.755839   res = 4.518E-03  delta-k (pcm) = 1337 D.R. = 0.9735
+[  NORMAL ]  Iteration 27:  k_eff = 0.768933   res = 4.394E-03  delta-k (pcm) = 1309 D.R. = 0.9726
+[  NORMAL ]  Iteration 28:  k_eff = 0.781694   res = 4.272E-03  delta-k (pcm) = 1276 D.R. = 0.9721
+[  NORMAL ]  Iteration 29:  k_eff = 0.794080   res = 4.153E-03  delta-k (pcm) = 1238 D.R. = 0.9721
+[  NORMAL ]  Iteration 30:  k_eff = 0.806057   res = 4.038E-03  delta-k (pcm) = 1197 D.R. = 0.9723
+[  NORMAL ]  Iteration 31:  k_eff = 0.817603   res = 3.927E-03  delta-k (pcm) = 1154 D.R. = 0.9726
+[  NORMAL ]  Iteration 32:  k_eff = 0.828704   res = 3.821E-03  delta-k (pcm) = 1110 D.R. = 0.9731
+[  NORMAL ]  Iteration 33:  k_eff = 0.839352   res = 3.721E-03  delta-k (pcm) = 1064 D.R. = 0.9736
+[  NORMAL ]  Iteration 34:  k_eff = 0.849545   res = 3.624E-03  delta-k (pcm) = 1019 D.R. = 0.9741
+[  NORMAL ]  Iteration 35:  k_eff = 0.859284   res = 3.533E-03  delta-k (pcm) = 973 D.R. = 0.9747
+[  NORMAL ]  Iteration 36:  k_eff = 0.868575   res = 3.445E-03  delta-k (pcm) = 929 D.R. = 0.9752
+[  NORMAL ]  Iteration 37:  k_eff = 0.877428   res = 3.361E-03  delta-k (pcm) = 885 D.R. = 0.9756
+[  NORMAL ]  Iteration 38:  k_eff = 0.885852   res = 3.280E-03  delta-k (pcm) = 842 D.R. = 0.9761
