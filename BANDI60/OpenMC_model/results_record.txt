@@ -137,3 +137,75 @@ settings.inactive = 150
  k-effective (Absorption)    = 1.05428 +/- 0.00020
  Combined k-effective        = 1.05401 +/- 0.00018
  Leakage Fraction            = 0.00967 +/- 0.00002
+
+
+04/11/2026
+# Running with FOX
+
+threads = 32
+settings.particles = 100000
+settings.generations_per_batch = 1
+settings.batches = 450
+settings.inactive = 150
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 7.8257e+00 seconds
+   Reading cross sections          = 7.5970e+00 seconds
+ Total time in simulation          = 3.5107e+02 seconds
+   Time in transport only          = 3.4494e+02 seconds
+   Time in inactive batches        = 8.6261e+01 seconds
+   Time in active batches          = 2.6481e+02 seconds
+   Time synchronizing fission bank = 4.4058e+00 seconds
+     Sampling source sites         = 3.9302e+00 seconds
+     SEND/RECV source sites        = 4.7540e-01 seconds
+   Time accumulating tallies       = 1.4317e-01 seconds
+   Time writing statepoints        = 2.0813e-02 seconds
+ Total time for finalization       = 5.0128e-03 seconds
+ Total time elapsed                = 3.5896e+02 seconds
+ Calculation Rate (inactive)       = 173891 particles/second
+ Calculation Rate (active)         = 113289 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.05369 +/- 0.00022
+ k-effective (Track-length)  = 1.05351 +/- 0.00025
+ k-effective (Absorption)    = 1.05428 +/- 0.00020
+ Combined k-effective        = 1.05401 +/- 0.00018
+ Leakage Fraction            = 0.00967 +/- 0.00002
+
+
+04/11/2026
+# Running with FOX
+
+threads = 64
+settings.particles = 100000
+settings.generations_per_batch = 1
+settings.batches = 450
+settings.inactive = 150
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 5.6401e+00 seconds
+   Reading cross sections          = 5.1592e+00 seconds
+ Total time in simulation          = 3.2613e+02 seconds
+   Time in transport only          = 2.9951e+02 seconds
+   Time in inactive batches        = 8.1825e+01 seconds
+   Time in active batches          = 2.4431e+02 seconds
+   Time synchronizing fission bank = 4.3096e+00 seconds
+     Sampling source sites         = 3.8357e+00 seconds
+     SEND/RECV source sites        = 4.7356e-01 seconds
+   Time accumulating tallies       = 2.0105e+01 seconds
+   Time writing statepoints        = 2.0030e-02 seconds
+ Total time for finalization       = 5.2089e-03 seconds
+ Total time elapsed                = 3.3187e+02 seconds
+ Calculation Rate (inactive)       = 183318 particles/second
+ Calculation Rate (active)         = 122796 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.05369 +/- 0.00022
+ k-effective (Track-length)  = 1.05351 +/- 0.00025
+ k-effective (Absorption)    = 1.05428 +/- 0.00020
+ Combined k-effective        = 1.05401 +/- 0.00018
+ Leakage Fraction            = 0.00967 +/- 0.00002

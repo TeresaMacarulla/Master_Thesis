@@ -108,5 +108,8 @@ steel2.set_density("g/cm3", 8.000)  #room T
 steel2.temperature = 293.6 #type: ignore
 
 materials = openmc.Materials([uo2, helium, zirc, water, pyrex5, pyrex10, pyrex25, pyrex35, pyrex40, steel, steel2])
-materials.cross_sections = "/home/teres/nuclear_data/openmc/endfb-vii.1-hdf5/cross_sections.xml"
+import os
+cross_sections = os.environ.get("OPENMC_CROSS_SECTIONS")
+if cross_sections is not None:
+    materials.cross_sections = cross_sections
 materials.export_to_xml()

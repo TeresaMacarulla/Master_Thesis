@@ -22,6 +22,7 @@ import numpy as np
 import openmc
 import openmc.mgxs
 import shutil
+import os
 
 # =============================================================================
 # PATHS
@@ -78,7 +79,25 @@ for path in (GEOMETRY_XML, SETTINGS_XML, MATERIALS_XML):
 
 # Load the material objects first, then force the geometry to use those same
 # material instances. This avoids having two independent sets of Material objects.
+
 materials = openmc.Materials.from_xml(MATERIALS_XML)
+
+# Use the cross-section library configured for the current environment.
+cross_sections = os.environ.get("OPENMC_CROSS_SECTIONS")
+
+if cross_sections is None:
+    raise RuntimeError("OPENMC_CROSS_SECTIONS is not defined.")
+
+cross_sections = Path(cross_sections).expanduser().resolve()
+
+if not cross_sections.exists():
+    raise FileNotFoundError(
+        f"Cross sections XML file not found: {cross_sections}"
+    )
+
+materials.cross_sections = str(cross_sections)
+print(f"Using cross sections: {materials.cross_sections}")
+
 geometry = openmc.Geometry.from_xml(GEOMETRY_XML, materials=materials)
 settings = openmc.Settings.from_xml(SETTINGS_XML)
 
@@ -168,7 +187,16 @@ print(f"Run directory: {RUN_DIR}")
 print(f"Number of material domains: {len(mgxs_lib.domains)}")
 print(f"Number of energy groups: {NUM_GROUPS}\n")
 
-openmc.run(cwd=RUN_DIR, threads=4)
+num_threads = int(
+    os.environ.get(
+        "SLURM_CPUS_PER_TASK",
+        os.environ.get("OMP_NUM_THREADS", 4)
+    )
+)
+
+print(f"OpenMC threads: {num_threads}")
+
+openmc.run(cwd=RUN_DIR, threads=num_threads)
 
 statepoint_path = RUN_DIR / f"statepoint.{settings.batches}.h5"
 if not statepoint_path.exists():
