@@ -144,43 +144,42 @@ log.py_printf(
 ###############################################################################
 #                             Generating Plots
 ###############################################################################
-"""
-openmoc.log.py_printf('NORMAL', 'Plotting data...')
+
+#openmoc.log.py_printf('NORMAL', 'Plotting data...')
 #plotter.plot_quadrature(solver)
 
-fig = plotter.plot_tracks(track_generator, get_figure=True, plot_3D=True)
-fig.savefig(PLOTS_DIR / "tracks_3D.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_tracks(track_generator, get_figure=True, plot_3D=True)
+#fig.savefig(PLOTS_DIR / "tracks_3D.pdf", bbox_inches="tight")
+#plt.close(fig)
 
-fig = plotter.plot_tracks(track_generator, get_figure=True)
-fig.savefig(PLOTS_DIR / "tracks_2D.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_tracks(track_generator, get_figure=True)
+#fig.savefig(PLOTS_DIR / "tracks_2D.pdf", bbox_inches="tight")
+#plt.close(fig)
 
-fig = plotter.plot_segments(track_generator, get_figure=True, plot_3D=True)
-fig.savefig(PLOTS_DIR / "segments_3D.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_segments(track_generator, get_figure=True, plot_3D=True)
+#fig.savefig(PLOTS_DIR / "segments_3D.pdf", bbox_inches="tight")
+#plt.close(fig)
 
-fig = plotter.plot_segments(track_generator, get_figure=True)
-fig.savefig(PLOTS_DIR / "segments_2D.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_segments(track_generator, get_figure=True)
+#fig.savefig(PLOTS_DIR / "segments_2D.pdf", bbox_inches="tight")
+#plt.close(fig)
 
 #plotter.plot_materials(geometry, gridsize=500, plane='xy', offset=0.)
 #plotter.plot_cells(geometry, gridsize=500, plane='xy', offset=0.)
 
-fig = plotter.plot_flat_source_regions(geometry, gridsize=1000, plane='xy', centroids=True, get_figure=True)
-fig.savefig(PLOTS_DIR / "FSR_xy.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_flat_source_regions(geometry, gridsize=1000, plane='xy', centroids=True, get_figure=True)
+#fig.savefig(PLOTS_DIR / "FSR_xy.pdf", bbox_inches="tight")
+#plt.close(fig)
 
-fig = plotter.plot_flat_source_regions(geometry, gridsize=1000, plane='xz', centroids=True, get_figure=True)
-fig.savefig(PLOTS_DIR / "FSR_xz.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_flat_source_regions(geometry, gridsize=1000, plane='xz', centroids=True, get_figure=True)
+#fig.savefig(PLOTS_DIR / "FSR_xz.pdf", bbox_inches="tight")
+#plt.close(fig)
 
-fig = plotter.plot_fission_rates(solver, norm=True, gridsize=1000, plane='xy', get_figure=True)
-fig.savefig(PLOTS_DIR / "fission_rates_xy.pdf", bbox_inches="tight")
-plt.close(fig)
+#fig = plotter.plot_fission_rates(solver, norm=True, gridsize=1000, plane='xy', get_figure=True)
+#fig.savefig(PLOTS_DIR / "fission_rates_xy.pdf", bbox_inches="tight")
+#plt.close(fig)
 
 #plotter.plot_spatial_fluxes(solver, energy_groups=[1,2,3,4,5,6,7], plane='xy', offset=0.)
 #plotter.plot_energy_fluxes(solver, fsrs=range(geometry.getNumFSRs()))
 
 openmoc.log.py_printf('TITLE', 'Finished')
-"""
