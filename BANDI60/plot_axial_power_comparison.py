@@ -10,7 +10,8 @@ BANDI60/
 │       └── axial_power_openmc_*.csv
 ├── OpenMOC_model/
 │   └── log/
-│       └── fsr_fission_*.csv
+|       └── fission/
+│           └── fsr_fission_*.csv
 └── plots/
     └── axial_power_comparison.pdf
 
@@ -55,7 +56,7 @@ OUTPUT_FILENAME = "axial_power_comparison.pdf"
 BASE_DIR = Path(__file__).resolve().parent
 
 OPENMC_LOG_DIR = BASE_DIR / "OpenMC_model" / "log"
-OPENMOC_LOG_DIR = BASE_DIR / "OpenMOC_model" / "log"
+OPENMOC_LOG_DIR = BASE_DIR / "OpenMOC_model" / "log" / "fission"
 
 PLOTS_DIR = BASE_DIR / "plots"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)

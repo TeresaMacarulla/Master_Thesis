@@ -1,0 +1,942 @@
+Current local time and date: Sun Dec  6 18:47:56 2026
+[  NORMAL ]  Importing BANDI-60 materials from HDF5...
+[  NORMAL ]  Creating pin-cell universes...
+[  NORMAL ]  Creating five BANDI-60 Pyrex assembly types...
+[  NORMAL ]  Creating BANDI-60 OpenMOC geometry...
+[  NORMAL ]  Set global axial mesh of width 240.0000 cm
+[  NORMAL ]  Initializing flat source regions...
+[  NORMAL ]  BANDI-60 geometry: 52 FAs; FA counts = 5%:8, 10%:12, 25%:16,
+[  NORMAL ]  ...  35%:12, 40%:4
+[  NORMAL ]  Each FA: 240 fuel pins, 24 Pyrex pins, 24 guide tubes, 1
+[  NORMAL ]  ...  instrument tube
+[  NORMAL ]  Pin pitch = 1.260 cm; FA pitch = 21.500 cm; active height = 200.0 c
+[  NORMAL ]  Initializing the track generator...
+[  NORMAL ]  CPUs on rank 0 process: 32 33 34 35 36 37 38 39 
+[  NORMAL ]  Initializing 2D tracks...
+[  NORMAL ]  Initializing 2D tracks reflections...
+[  NORMAL ]  Initializing 2D tracks array...
+[  NORMAL ]  Initializing 3D tracks...
+[  NORMAL ]  RMS polar angle correction 0.135535 %
+[  NORMAL ]  Max polar angle correction 0.437775 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 0.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 10.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 20.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 30.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 40.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 50.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 60.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 70.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 80.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 90.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 99.98 %
+[  NORMAL ]  3D Tracks in domain: 1518500
+[  NORMAL ]  Ray tracing for axially extruded track segmentation...
+[  NORMAL ]  Progress Segmenting 2D Tracks: 0.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 10.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 20.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 30.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 40.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 50.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 60.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 70.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 80.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 90.02 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 100.00 %
+[  NORMAL ]  Initializing FSRs axially...
+[  NORMAL ]  Initializing 3D FSRs in axially extruded regions...
+[  NORMAL ]  Progress initializing 3D FSRs: 0.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 10.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 20.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 30.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 40.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 50.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 60.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 70.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 80.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 90.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 100.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 0.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 10.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 20.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 30.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 40.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 50.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 60.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 70.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 80.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 90.00 %
+[  NORMAL ]  Progress reordering FSR IDs: 100.00 %
+[  NORMAL ]  Finished initializing 3D FSRs
+[  NORMAL ]  Initializing FSR lookup vectors
+[  NORMAL ]  Total number of FSRs 237193
+[  NORMAL ]  Initializing MOC eigenvalue solver...
+[  NORMAL ]  Initializing solver arrays...
+[  NORMAL ]  Splitting segments since the maximum optical length in the domain is 144.888290 and the maximum supported by the
+[  NORMAL ]  ...  exponential evaluator is 100.000000.
+[  NORMAL ]  Max boundary angular flux storage per domain = 170.07 MB
+[  NORMAL ]  Max scalar flux storage per domain =  13.28 MB
+[  NORMAL ]  Max source storage per domain =   6.64 MB
+[  NORMAL ]  Number of azimuthal angles = 16
+[  NORMAL ]  Azimuthal ray spacing = 0.500000
+[  NORMAL ]  Number of polar angles = 2
+[  NORMAL ]  Z-spacing = 2.500000
+[  NORMAL ]  Source type = Flat
+[  NORMAL ]  MOC transport undamped
+[  NORMAL ]  CMFD acceleration: OFF
+[  NORMAL ]  Using 8 threads
+[  NORMAL ]  Computing the eigenvalue...
+[  NORMAL ]  Iteration 0:  k_eff = 0.794977   res = 2.809E-02  delta-k (pcm) = -20502 D.R. = 0.0281
+[  NORMAL ]  Iteration 1:  k_eff = 0.738517   res = 8.873E-03  delta-k (pcm) = -5645 D.R. = 0.3159
+[  NORMAL ]  Iteration 2:  k_eff = 0.710617   res = 7.184E-03  delta-k (pcm) = -2789 D.R. = 0.8097
+[  NORMAL ]  Iteration 3:  k_eff = 0.690934   res = 6.506E-03  delta-k (pcm) = -1968 D.R. = 0.9055
+[  NORMAL ]  Iteration 4:  k_eff = 0.674214   res = 6.259E-03  delta-k (pcm) = -1671 D.R. = 0.9620
+[  NORMAL ]  Iteration 5:  k_eff = 0.658972   res = 6.024E-03  delta-k (pcm) = -1524 D.R. = 0.9626
+[  NORMAL ]  Iteration 6:  k_eff = 0.645028   res = 5.647E-03  delta-k (pcm) = -1394 D.R. = 0.9374
+[  NORMAL ]  Iteration 7:  k_eff = 0.632661   res = 5.097E-03  delta-k (pcm) = -1236 D.R. = 0.9026
+[  NORMAL ]  Iteration 8:  k_eff = 0.622252   res = 4.397E-03  delta-k (pcm) = -1040 D.R. = 0.8626
+[  NORMAL ]  Iteration 9:  k_eff = 0.614127   res = 3.601E-03  delta-k (pcm) = -812 D.R. = 0.8191
+[  NORMAL ]  Iteration 10:  k_eff = 0.608495   res = 2.804E-03  delta-k (pcm) = -563 D.R. = 0.7787
+[  NORMAL ]  Iteration 11:  k_eff = 0.605439   res = 2.162E-03  delta-k (pcm) = -305 D.R. = 0.7709
+[  NORMAL ]  Iteration 12:  k_eff = 0.604930   res = 1.905E-03  delta-k (pcm) = -50 D.R. = 0.8811
+[  NORMAL ]  Iteration 13:  k_eff = 0.606848   res = 2.128E-03  delta-k (pcm) = 191 D.R. = 1.1173
+[  NORMAL ]  Iteration 14:  k_eff = 0.611007   res = 2.622E-03  delta-k (pcm) = 415 D.R. = 1.2318
+[  NORMAL ]  Iteration 15:  k_eff = 0.617177   res = 3.165E-03  delta-k (pcm) = 616 D.R. = 1.2072
+[  NORMAL ]  Iteration 16:  k_eff = 0.625103   res = 3.653E-03  delta-k (pcm) = 792 D.R. = 1.1542
+[  NORMAL ]  Iteration 17:  k_eff = 0.634522   res = 4.046E-03  delta-k (pcm) = 941 D.R. = 1.1076
+[  NORMAL ]  Iteration 18:  k_eff = 0.645174   res = 4.335E-03  delta-k (pcm) = 1065 D.R. = 1.0714
+[  NORMAL ]  Iteration 19:  k_eff = 0.656809   res = 4.524E-03  delta-k (pcm) = 1163 D.R. = 1.0437
+[  NORMAL ]  Iteration 20:  k_eff = 0.669197   res = 4.626E-03  delta-k (pcm) = 1238 D.R. = 1.0224
+[  NORMAL ]  Iteration 21:  k_eff = 0.682127   res = 4.654E-03  delta-k (pcm) = 1293 D.R. = 1.0061
+[  NORMAL ]  Iteration 22:  k_eff = 0.695412   res = 4.624E-03  delta-k (pcm) = 1328 D.R. = 0.9935
+[  NORMAL ]  Iteration 23:  k_eff = 0.708885   res = 4.549E-03  delta-k (pcm) = 1347 D.R. = 0.9839
+[  NORMAL ]  Iteration 24:  k_eff = 0.722406   res = 4.442E-03  delta-k (pcm) = 1352 D.R. = 0.9765
+[  NORMAL ]  Iteration 25:  k_eff = 0.735853   res = 4.314E-03  delta-k (pcm) = 1344 D.R. = 0.9710
+[  NORMAL ]  Iteration 26:  k_eff = 0.749126   res = 4.171E-03  delta-k (pcm) = 1327 D.R. = 0.9670
+[  NORMAL ]  Iteration 27:  k_eff = 0.762143   res = 4.022E-03  delta-k (pcm) = 1301 D.R. = 0.9641
+[  NORMAL ]  Iteration 28:  k_eff = 0.774837   res = 3.870E-03  delta-k (pcm) = 1269 D.R. = 0.9622
+[  NORMAL ]  Iteration 29:  k_eff = 0.787157   res = 3.719E-03  delta-k (pcm) = 1231 D.R. = 0.9611
+[  NORMAL ]  Iteration 30:  k_eff = 0.799062   res = 3.573E-03  delta-k (pcm) = 1190 D.R. = 0.9605
+[  NORMAL ]  Iteration 31:  k_eff = 0.810524   res = 3.431E-03  delta-k (pcm) = 1146 D.R. = 0.9604
+[  NORMAL ]  Iteration 32:  k_eff = 0.821524   res = 3.296E-03  delta-k (pcm) = 1099 D.R. = 0.9607
+[  NORMAL ]  Iteration 33:  k_eff = 0.832049   res = 3.168E-03  delta-k (pcm) = 1052 D.R. = 0.9612
+[  NORMAL ]  Iteration 34:  k_eff = 0.842095   res = 3.048E-03  delta-k (pcm) = 1004 D.R. = 0.9619
+[  NORMAL ]  Iteration 35:  k_eff = 0.851661   res = 2.934E-03  delta-k (pcm) = 956 D.R. = 0.9627
+[  NORMAL ]  Iteration 36:  k_eff = 0.860752   res = 2.827E-03  delta-k (pcm) = 909 D.R. = 0.9636
+[  NORMAL ]  Iteration 37:  k_eff = 0.869376   res = 2.727E-03  delta-k (pcm) = 862 D.R. = 0.9646
+[  NORMAL ]  Iteration 38:  k_eff = 0.877543   res = 2.633E-03  delta-k (pcm) = 816 D.R. = 0.9655
+[  NORMAL ]  Iteration 39:  k_eff = 0.885267   res = 2.545E-03  delta-k (pcm) = 772 D.R. = 0.9665
+[  NORMAL ]  Iteration 40:  k_eff = 0.892562   res = 2.462E-03  delta-k (pcm) = 729 D.R. = 0.9674
+[  NORMAL ]  Iteration 41:  k_eff = 0.899443   res = 2.384E-03  delta-k (pcm) = 688 D.R. = 0.9683
+[  NORMAL ]  Iteration 42:  k_eff = 0.905927   res = 2.310E-03  delta-k (pcm) = 648 D.R. = 0.9691
+[  NORMAL ]  Iteration 43:  k_eff = 0.912032   res = 2.240E-03  delta-k (pcm) = 610 D.R. = 0.9699
+[  NORMAL ]  Iteration 44:  k_eff = 0.917774   res = 2.175E-03  delta-k (pcm) = 574 D.R. = 0.9706
+[  NORMAL ]  Iteration 45:  k_eff = 0.923172   res = 2.112E-03  delta-k (pcm) = 539 D.R. = 0.9713
+[  NORMAL ]  Iteration 46:  k_eff = 0.928241   res = 2.053E-03  delta-k (pcm) = 506 D.R. = 0.9719
+[  NORMAL ]  Iteration 47:  k_eff = 0.932999   res = 1.996E-03  delta-k (pcm) = 475 D.R. = 0.9725
+[  NORMAL ]  Iteration 48:  k_eff = 0.937463   res = 1.943E-03  delta-k (pcm) = 446 D.R. = 0.9731
+[  NORMAL ]  Iteration 49:  k_eff = 0.941649   res = 1.892E-03  delta-k (pcm) = 418 D.R. = 0.9737
+[  NORMAL ]  Iteration 50:  k_eff = 0.945572   res = 1.843E-03  delta-k (pcm) = 392 D.R. = 0.9742
+[  NORMAL ]  Iteration 51:  k_eff = 0.949248   res = 1.796E-03  delta-k (pcm) = 367 D.R. = 0.9747
+[  NORMAL ]  Iteration 52:  k_eff = 0.952690   res = 1.752E-03  delta-k (pcm) = 344 D.R. = 0.9752
+[  NORMAL ]  Iteration 53:  k_eff = 0.955914   res = 1.709E-03  delta-k (pcm) = 322 D.R. = 0.9757
+[  NORMAL ]  Iteration 54:  k_eff = 0.958931   res = 1.669E-03  delta-k (pcm) = 301 D.R. = 0.9762
+[  NORMAL ]  Iteration 55:  k_eff = 0.961755   res = 1.630E-03  delta-k (pcm) = 282 D.R. = 0.9766
+[  NORMAL ]  Iteration 56:  k_eff = 0.964397   res = 1.592E-03  delta-k (pcm) = 264 D.R. = 0.9771
+[  NORMAL ]  Iteration 57:  k_eff = 0.966870   res = 1.557E-03  delta-k (pcm) = 247 D.R. = 0.9775
+[  NORMAL ]  Iteration 58:  k_eff = 0.969183   res = 1.522E-03  delta-k (pcm) = 231 D.R. = 0.9780
+[  NORMAL ]  Iteration 59:  k_eff = 0.971347   res = 1.489E-03  delta-k (pcm) = 216 D.R. = 0.9784
+[  NORMAL ]  Iteration 60:  k_eff = 0.973371   res = 1.458E-03  delta-k (pcm) = 202 D.R. = 0.9788
+[  NORMAL ]  Iteration 61:  k_eff = 0.975265   res = 1.427E-03  delta-k (pcm) = 189 D.R. = 0.9792
+[  NORMAL ]  Iteration 62:  k_eff = 0.977036   res = 1.398E-03  delta-k (pcm) = 177 D.R. = 0.9796
+[  NORMAL ]  Iteration 63:  k_eff = 0.978694   res = 1.370E-03  delta-k (pcm) = 165 D.R. = 0.9800
+[  NORMAL ]  Iteration 64:  k_eff = 0.980245   res = 1.344E-03  delta-k (pcm) = 155 D.R. = 0.9804
+[  NORMAL ]  Iteration 65:  k_eff = 0.981696   res = 1.318E-03  delta-k (pcm) = 145 D.R. = 0.9807
+[  NORMAL ]  Iteration 66:  k_eff = 0.983054   res = 1.293E-03  delta-k (pcm) = 135 D.R. = 0.9811
+[  NORMAL ]  Iteration 67:  k_eff = 0.984326   res = 1.269E-03  delta-k (pcm) = 127 D.R. = 0.9815
+[  NORMAL ]  Iteration 68:  k_eff = 0.985517   res = 1.246E-03  delta-k (pcm) = 119 D.R. = 0.9818
+[  NORMAL ]  Iteration 69:  k_eff = 0.986632   res = 1.223E-03  delta-k (pcm) = 111 D.R. = 0.9821
+[  NORMAL ]  Iteration 70:  k_eff = 0.987677   res = 1.202E-03  delta-k (pcm) = 104 D.R. = 0.9824
+[  NORMAL ]  Iteration 71:  k_eff = 0.988656   res = 1.181E-03  delta-k (pcm) = 97 D.R. = 0.9827
+[  NORMAL ]  Iteration 72:  k_eff = 0.989574   res = 1.161E-03  delta-k (pcm) = 91 D.R. = 0.9830
+[  NORMAL ]  Iteration 73:  k_eff = 0.990434   res = 1.142E-03  delta-k (pcm) = 86 D.R. = 0.9833
+[  NORMAL ]  Iteration 74:  k_eff = 0.991241   res = 1.123E-03  delta-k (pcm) = 80 D.R. = 0.9836
+[  NORMAL ]  Iteration 75:  k_eff = 0.991999   res = 1.105E-03  delta-k (pcm) = 75 D.R. = 0.9839
+[  NORMAL ]  Iteration 76:  k_eff = 0.992710   res = 1.087E-03  delta-k (pcm) = 71 D.R. = 0.9841
+[  NORMAL ]  Iteration 77:  k_eff = 0.993378   res = 1.070E-03  delta-k (pcm) = 66 D.R. = 0.9844
+[  NORMAL ]  Iteration 78:  k_eff = 0.994006   res = 1.054E-03  delta-k (pcm) = 62 D.R. = 0.9846
+[  NORMAL ]  Iteration 79:  k_eff = 0.994595   res = 1.038E-03  delta-k (pcm) = 58 D.R. = 0.9849
+[  NORMAL ]  Iteration 80:  k_eff = 0.995150   res = 1.023E-03  delta-k (pcm) = 55 D.R. = 0.9851
+[  NORMAL ]  Iteration 81:  k_eff = 0.995672   res = 1.008E-03  delta-k (pcm) = 52 D.R. = 0.9853
+[  NORMAL ]  Iteration 82:  k_eff = 0.996164   res = 9.930E-04  delta-k (pcm) = 49 D.R. = 0.9855
+[  NORMAL ]  Iteration 83:  k_eff = 0.996627   res = 9.788E-04  delta-k (pcm) = 46 D.R. = 0.9857
+[  NORMAL ]  Iteration 84:  k_eff = 0.997063   res = 9.650E-04  delta-k (pcm) = 43 D.R. = 0.9859
+[  NORMAL ]  Iteration 85:  k_eff = 0.997475   res = 9.516E-04  delta-k (pcm) = 41 D.R. = 0.9861
+[  NORMAL ]  Iteration 86:  k_eff = 0.997863   res = 9.386E-04  delta-k (pcm) = 38 D.R. = 0.9863
+[  NORMAL ]  Iteration 87:  k_eff = 0.998230   res = 9.259E-04  delta-k (pcm) = 36 D.R. = 0.9865
+[  NORMAL ]  Iteration 88:  k_eff = 0.998576   res = 9.135E-04  delta-k (pcm) = 34 D.R. = 0.9866
+[  NORMAL ]  Iteration 89:  k_eff = 0.998903   res = 9.015E-04  delta-k (pcm) = 32 D.R. = 0.9868
+[  NORMAL ]  Iteration 90:  k_eff = 0.999213   res = 8.897E-04  delta-k (pcm) = 30 D.R. = 0.9870
+[  NORMAL ]  Iteration 91:  k_eff = 0.999506   res = 8.782E-04  delta-k (pcm) = 29 D.R. = 0.9871
+[  NORMAL ]  Iteration 92:  k_eff = 0.999784   res = 8.671E-04  delta-k (pcm) = 27 D.R. = 0.9873
+[  NORMAL ]  Iteration 93:  k_eff = 1.000047   res = 8.561E-04  delta-k (pcm) = 26 D.R. = 0.9874
+[  NORMAL ]  Iteration 94:  k_eff = 1.000297   res = 8.455E-04  delta-k (pcm) = 24 D.R. = 0.9875
+[  NORMAL ]  Iteration 95:  k_eff = 1.000534   res = 8.350E-04  delta-k (pcm) = 23 D.R. = 0.9877
+[  NORMAL ]  Iteration 96:  k_eff = 1.000759   res = 8.248E-04  delta-k (pcm) = 22 D.R. = 0.9878
+[  NORMAL ]  Iteration 97:  k_eff = 1.000973   res = 8.149E-04  delta-k (pcm) = 21 D.R. = 0.9879
+[  NORMAL ]  Iteration 98:  k_eff = 1.001176   res = 8.051E-04  delta-k (pcm) = 20 D.R. = 0.9880
+[  NORMAL ]  Iteration 99:  k_eff = 1.001370   res = 7.956E-04  delta-k (pcm) = 19 D.R. = 0.9881
+[  NORMAL ]  Iteration 100:  k_eff = 1.001554   res = 7.862E-04  delta-k (pcm) = 18 D.R. = 0.9883
+[  NORMAL ]  Iteration 101:  k_eff = 1.001730   res = 7.771E-04  delta-k (pcm) = 17 D.R. = 0.9884
+[  NORMAL ]  Iteration 102:  k_eff = 1.001898   res = 7.681E-04  delta-k (pcm) = 16 D.R. = 0.9885
+[  NORMAL ]  Iteration 103:  k_eff = 1.002058   res = 7.593E-04  delta-k (pcm) = 16 D.R. = 0.9886
+[  NORMAL ]  Iteration 104:  k_eff = 1.002211   res = 7.507E-04  delta-k (pcm) = 15 D.R. = 0.9887
+[  NORMAL ]  Iteration 105:  k_eff = 1.002357   res = 7.422E-04  delta-k (pcm) = 14 D.R. = 0.9887
+[  NORMAL ]  Iteration 106:  k_eff = 1.002496   res = 7.340E-04  delta-k (pcm) = 13 D.R. = 0.9888
+[  NORMAL ]  Iteration 107:  k_eff = 1.002630   res = 7.258E-04  delta-k (pcm) = 13 D.R. = 0.9889
+[  NORMAL ]  Iteration 108:  k_eff = 1.002758   res = 7.178E-04  delta-k (pcm) = 12 D.R. = 0.9890
+[  NORMAL ]  Iteration 109:  k_eff = 1.002881   res = 7.100E-04  delta-k (pcm) = 12 D.R. = 0.9891
+[  NORMAL ]  Iteration 110:  k_eff = 1.002999   res = 7.023E-04  delta-k (pcm) = 11 D.R. = 0.9892
+[  NORMAL ]  Iteration 111:  k_eff = 1.003112   res = 6.947E-04  delta-k (pcm) = 11 D.R. = 0.9892
+[  NORMAL ]  Iteration 112:  k_eff = 1.003221   res = 6.873E-04  delta-k (pcm) = 10 D.R. = 0.9893
+[  NORMAL ]  Iteration 113:  k_eff = 1.003325   res = 6.800E-04  delta-k (pcm) = 10 D.R. = 0.9894
+[  NORMAL ]  Iteration 114:  k_eff = 1.003426   res = 6.728E-04  delta-k (pcm) = 10 D.R. = 0.9895
+[  NORMAL ]  Iteration 115:  k_eff = 1.003522   res = 6.658E-04  delta-k (pcm) = 9 D.R. = 0.9895
+[  NORMAL ]  Iteration 116:  k_eff = 1.003616   res = 6.589E-04  delta-k (pcm) = 9 D.R. = 0.9896
+[  NORMAL ]  Iteration 117:  k_eff = 1.003705   res = 6.520E-04  delta-k (pcm) = 8 D.R. = 0.9896
+[  NORMAL ]  Iteration 118:  k_eff = 1.003792   res = 6.453E-04  delta-k (pcm) = 8 D.R. = 0.9897
+[  NORMAL ]  Iteration 119:  k_eff = 1.003875   res = 6.387E-04  delta-k (pcm) = 8 D.R. = 0.9898
+[  NORMAL ]  Iteration 120:  k_eff = 1.003956   res = 6.322E-04  delta-k (pcm) = 8 D.R. = 0.9898
+[  NORMAL ]  Iteration 121:  k_eff = 1.004033   res = 6.258E-04  delta-k (pcm) = 7 D.R. = 0.9899
+[  NORMAL ]  Iteration 122:  k_eff = 1.004109   res = 6.195E-04  delta-k (pcm) = 7 D.R. = 0.9899
+[  NORMAL ]  Iteration 123:  k_eff = 1.004181   res = 6.133E-04  delta-k (pcm) = 7 D.R. = 0.9900
+[  NORMAL ]  Iteration 124:  k_eff = 1.004252   res = 6.072E-04  delta-k (pcm) = 7 D.R. = 0.9900
+[  NORMAL ]  Iteration 125:  k_eff = 1.004320   res = 6.012E-04  delta-k (pcm) = 6 D.R. = 0.9901
+[  NORMAL ]  Iteration 126:  k_eff = 1.004386   res = 5.953E-04  delta-k (pcm) = 6 D.R. = 0.9901
+[  NORMAL ]  Iteration 127:  k_eff = 1.004449   res = 5.894E-04  delta-k (pcm) = 6 D.R. = 0.9902
+[  NORMAL ]  Iteration 128:  k_eff = 1.004511   res = 5.837E-04  delta-k (pcm) = 6 D.R. = 0.9902
+[  NORMAL ]  Iteration 129:  k_eff = 1.004571   res = 5.780E-04  delta-k (pcm) = 6 D.R. = 0.9903
+[  NORMAL ]  Iteration 130:  k_eff = 1.004630   res = 5.724E-04  delta-k (pcm) = 5 D.R. = 0.9903
+[  NORMAL ]  Iteration 131:  k_eff = 1.004686   res = 5.669E-04  delta-k (pcm) = 5 D.R. = 0.9904
+[  NORMAL ]  Iteration 132:  k_eff = 1.004741   res = 5.614E-04  delta-k (pcm) = 5 D.R. = 0.9904
+[  NORMAL ]  Iteration 133:  k_eff = 1.004795   res = 5.561E-04  delta-k (pcm) = 5 D.R. = 0.9905
+[  NORMAL ]  Iteration 134:  k_eff = 1.004846   res = 5.508E-04  delta-k (pcm) = 5 D.R. = 0.9905
+[  NORMAL ]  Iteration 135:  k_eff = 1.004897   res = 5.456E-04  delta-k (pcm) = 5 D.R. = 0.9905
+[  NORMAL ]  Iteration 136:  k_eff = 1.004946   res = 5.404E-04  delta-k (pcm) = 4 D.R. = 0.9906
+[  NORMAL ]  Iteration 137:  k_eff = 1.004994   res = 5.354E-04  delta-k (pcm) = 4 D.R. = 0.9906
+[  NORMAL ]  Iteration 138:  k_eff = 1.005040   res = 5.304E-04  delta-k (pcm) = 4 D.R. = 0.9907
+[  NORMAL ]  Iteration 139:  k_eff = 1.005086   res = 5.254E-04  delta-k (pcm) = 4 D.R. = 0.9907
+[  NORMAL ]  Iteration 140:  k_eff = 1.005130   res = 5.205E-04  delta-k (pcm) = 4 D.R. = 0.9907
+[  NORMAL ]  Iteration 141:  k_eff = 1.005173   res = 5.157E-04  delta-k (pcm) = 4 D.R. = 0.9908
+[  NORMAL ]  Iteration 142:  k_eff = 1.005215   res = 5.110E-04  delta-k (pcm) = 4 D.R. = 0.9908
+[  NORMAL ]  Iteration 143:  k_eff = 1.005256   res = 5.063E-04  delta-k (pcm) = 4 D.R. = 0.9908
+[  NORMAL ]  Iteration 144:  k_eff = 1.005296   res = 5.017E-04  delta-k (pcm) = 3 D.R. = 0.9909
+[  NORMAL ]  Iteration 145:  k_eff = 1.005334   res = 4.971E-04  delta-k (pcm) = 3 D.R. = 0.9909
+[  NORMAL ]  Iteration 146:  k_eff = 1.005372   res = 4.926E-04  delta-k (pcm) = 3 D.R. = 0.9909
+[  NORMAL ]  Iteration 147:  k_eff = 1.005410   res = 4.881E-04  delta-k (pcm) = 3 D.R. = 0.9910
+[  NORMAL ]  Iteration 148:  k_eff = 1.005446   res = 4.837E-04  delta-k (pcm) = 3 D.R. = 0.9910
+[  NORMAL ]  Iteration 149:  k_eff = 1.005481   res = 4.794E-04  delta-k (pcm) = 3 D.R. = 0.9910
+[  NORMAL ]  Iteration 150:  k_eff = 1.005516   res = 4.751E-04  delta-k (pcm) = 3 D.R. = 0.9911
+[  NORMAL ]  Iteration 151:  k_eff = 1.005550   res = 4.709E-04  delta-k (pcm) = 3 D.R. = 0.9911
+[  NORMAL ]  Iteration 152:  k_eff = 1.005583   res = 4.667E-04  delta-k (pcm) = 3 D.R. = 0.9911
+[  NORMAL ]  Iteration 153:  k_eff = 1.005615   res = 4.626E-04  delta-k (pcm) = 3 D.R. = 0.9911
+[  NORMAL ]  Iteration 154:  k_eff = 1.005647   res = 4.585E-04  delta-k (pcm) = 3 D.R. = 0.9912
+[  NORMAL ]  Iteration 155:  k_eff = 1.005678   res = 4.544E-04  delta-k (pcm) = 3 D.R. = 0.9912
+[  NORMAL ]  Iteration 156:  k_eff = 1.005708   res = 4.505E-04  delta-k (pcm) = 3 D.R. = 0.9912
+[  NORMAL ]  Iteration 157:  k_eff = 1.005738   res = 4.465E-04  delta-k (pcm) = 2 D.R. = 0.9913
+[  NORMAL ]  Iteration 158:  k_eff = 1.005767   res = 4.426E-04  delta-k (pcm) = 2 D.R. = 0.9913
+[  NORMAL ]  Iteration 159:  k_eff = 1.005795   res = 4.388E-04  delta-k (pcm) = 2 D.R. = 0.9913
+[  NORMAL ]  Iteration 160:  k_eff = 1.005823   res = 4.350E-04  delta-k (pcm) = 2 D.R. = 0.9913
+[  NORMAL ]  Iteration 161:  k_eff = 1.005850   res = 4.312E-04  delta-k (pcm) = 2 D.R. = 0.9914
+[  NORMAL ]  Iteration 162:  k_eff = 1.005877   res = 4.275E-04  delta-k (pcm) = 2 D.R. = 0.9914
+[  NORMAL ]  Iteration 163:  k_eff = 1.005903   res = 4.238E-04  delta-k (pcm) = 2 D.R. = 0.9914
+[  NORMAL ]  Iteration 164:  k_eff = 1.005929   res = 4.202E-04  delta-k (pcm) = 2 D.R. = 0.9914
+[  NORMAL ]  Iteration 165:  k_eff = 1.005954   res = 4.166E-04  delta-k (pcm) = 2 D.R. = 0.9915
+[  NORMAL ]  Iteration 166:  k_eff = 1.005979   res = 4.131E-04  delta-k (pcm) = 2 D.R. = 0.9915
+[  NORMAL ]  Iteration 167:  k_eff = 1.006003   res = 4.096E-04  delta-k (pcm) = 2 D.R. = 0.9915
+[  NORMAL ]  Iteration 168:  k_eff = 1.006027   res = 4.061E-04  delta-k (pcm) = 2 D.R. = 0.9915
+[  NORMAL ]  Iteration 169:  k_eff = 1.006050   res = 4.027E-04  delta-k (pcm) = 2 D.R. = 0.9916
+[  NORMAL ]  Iteration 170:  k_eff = 1.006073   res = 3.993E-04  delta-k (pcm) = 2 D.R. = 0.9916
+[  NORMAL ]  Iteration 171:  k_eff = 1.006095   res = 3.959E-04  delta-k (pcm) = 2 D.R. = 0.9916
+[  NORMAL ]  Iteration 172:  k_eff = 1.006117   res = 3.926E-04  delta-k (pcm) = 2 D.R. = 0.9916
+[  NORMAL ]  Iteration 173:  k_eff = 1.006139   res = 3.894E-04  delta-k (pcm) = 2 D.R. = 0.9917
+[  NORMAL ]  Iteration 174:  k_eff = 1.006160   res = 3.861E-04  delta-k (pcm) = 2 D.R. = 0.9917
+[  NORMAL ]  Iteration 175:  k_eff = 1.006181   res = 3.829E-04  delta-k (pcm) = 2 D.R. = 0.9917
+[  NORMAL ]  Iteration 176:  k_eff = 1.006202   res = 3.797E-04  delta-k (pcm) = 2 D.R. = 0.9917
+[  NORMAL ]  Iteration 177:  k_eff = 1.006222   res = 3.766E-04  delta-k (pcm) = 2 D.R. = 0.9917
+[  NORMAL ]  Iteration 178:  k_eff = 1.006241   res = 3.735E-04  delta-k (pcm) = 1 D.R. = 0.9918
+[  NORMAL ]  Iteration 179:  k_eff = 1.006261   res = 3.704E-04  delta-k (pcm) = 1 D.R. = 0.9918
+[  NORMAL ]  Iteration 180:  k_eff = 1.006280   res = 3.674E-04  delta-k (pcm) = 1 D.R. = 0.9918
+[  NORMAL ]  Iteration 181:  k_eff = 1.006299   res = 3.644E-04  delta-k (pcm) = 1 D.R. = 0.9918
+[  NORMAL ]  Iteration 182:  k_eff = 1.006317   res = 3.614E-04  delta-k (pcm) = 1 D.R. = 0.9918
+[  NORMAL ]  Iteration 183:  k_eff = 1.006335   res = 3.585E-04  delta-k (pcm) = 1 D.R. = 0.9919
+[  NORMAL ]  Iteration 184:  k_eff = 1.006353   res = 3.556E-04  delta-k (pcm) = 1 D.R. = 0.9919
+[  NORMAL ]  Iteration 185:  k_eff = 1.006371   res = 3.527E-04  delta-k (pcm) = 1 D.R. = 0.9919
+[  NORMAL ]  Iteration 186:  k_eff = 1.006388   res = 3.499E-04  delta-k (pcm) = 1 D.R. = 0.9919
+[  NORMAL ]  Iteration 187:  k_eff = 1.006405   res = 3.471E-04  delta-k (pcm) = 1 D.R. = 0.9920
+[  NORMAL ]  Iteration 188:  k_eff = 1.006421   res = 3.443E-04  delta-k (pcm) = 1 D.R. = 0.9920
+[  NORMAL ]  Iteration 189:  k_eff = 1.006438   res = 3.415E-04  delta-k (pcm) = 1 D.R. = 0.9920
+[  NORMAL ]  Iteration 190:  k_eff = 1.006454   res = 3.388E-04  delta-k (pcm) = 1 D.R. = 0.9920
+[  NORMAL ]  Iteration 191:  k_eff = 1.006470   res = 3.361E-04  delta-k (pcm) = 1 D.R. = 0.9920
+[  NORMAL ]  Iteration 192:  k_eff = 1.006485   res = 3.334E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 193:  k_eff = 1.006501   res = 3.308E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 194:  k_eff = 1.006516   res = 3.282E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 195:  k_eff = 1.006531   res = 3.256E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 196:  k_eff = 1.006545   res = 3.230E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 197:  k_eff = 1.006560   res = 3.205E-04  delta-k (pcm) = 1 D.R. = 0.9921
+[  NORMAL ]  Iteration 198:  k_eff = 1.006574   res = 3.180E-04  delta-k (pcm) = 1 D.R. = 0.9922
+[  NORMAL ]  Iteration 199:  k_eff = 1.006588   res = 3.155E-04  delta-k (pcm) = 1 D.R. = 0.9922
+[  NORMAL ]  Iteration 200:  k_eff = 1.006602   res = 3.130E-04  delta-k (pcm) = 1 D.R. = 0.9922
+[  NORMAL ]  Iteration 201:  k_eff = 1.006615   res = 3.106E-04  delta-k (pcm) = 1 D.R. = 0.9922
+[  NORMAL ]  Iteration 202:  k_eff = 1.006629   res = 3.082E-04  delta-k (pcm) = 1 D.R. = 0.9922
+[  NORMAL ]  Iteration 203:  k_eff = 1.006642   res = 3.058E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 204:  k_eff = 1.006655   res = 3.034E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 205:  k_eff = 1.006667   res = 3.011E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 206:  k_eff = 1.006680   res = 2.988E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 207:  k_eff = 1.006692   res = 2.965E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 208:  k_eff = 1.006705   res = 2.942E-04  delta-k (pcm) = 1 D.R. = 0.9923
+[  NORMAL ]  Iteration 209:  k_eff = 1.006717   res = 2.920E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 210:  k_eff = 1.006728   res = 2.897E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 211:  k_eff = 1.006740   res = 2.875E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 212:  k_eff = 1.006752   res = 2.854E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 213:  k_eff = 1.006763   res = 2.832E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 214:  k_eff = 1.006774   res = 2.811E-04  delta-k (pcm) = 1 D.R. = 0.9924
+[  NORMAL ]  Iteration 215:  k_eff = 1.006785   res = 2.789E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 216:  k_eff = 1.006796   res = 2.768E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 217:  k_eff = 1.006807   res = 2.748E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 218:  k_eff = 1.006818   res = 2.727E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 219:  k_eff = 1.006828   res = 2.707E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 220:  k_eff = 1.006838   res = 2.686E-04  delta-k (pcm) = 1 D.R. = 0.9925
+[  NORMAL ]  Iteration 221:  k_eff = 1.006849   res = 2.666E-04  delta-k (pcm) = 1 D.R. = 0.9926
+[  NORMAL ]  Iteration 222:  k_eff = 1.006859   res = 2.647E-04  delta-k (pcm) = 1 D.R. = 0.9926
+[  NORMAL ]  Iteration 223:  k_eff = 1.006868   res = 2.627E-04  delta-k (pcm) = 0 D.R. = 0.9926
+[  NORMAL ]  Iteration 224:  k_eff = 1.006878   res = 2.608E-04  delta-k (pcm) = 0 D.R. = 0.9926
+[  NORMAL ]  Iteration 225:  k_eff = 1.006888   res = 2.588E-04  delta-k (pcm) = 0 D.R. = 0.9926
+[  NORMAL ]  Iteration 226:  k_eff = 1.006897   res = 2.569E-04  delta-k (pcm) = 0 D.R. = 0.9926
+[  NORMAL ]  Iteration 227:  k_eff = 1.006907   res = 2.550E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 228:  k_eff = 1.006916   res = 2.532E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 229:  k_eff = 1.006925   res = 2.513E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 230:  k_eff = 1.006934   res = 2.495E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 231:  k_eff = 1.006943   res = 2.477E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 232:  k_eff = 1.006952   res = 2.459E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 233:  k_eff = 1.006961   res = 2.441E-04  delta-k (pcm) = 0 D.R. = 0.9927
+[  NORMAL ]  Iteration 234:  k_eff = 1.006969   res = 2.423E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 235:  k_eff = 1.006978   res = 2.406E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 236:  k_eff = 1.006986   res = 2.388E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 237:  k_eff = 1.006994   res = 2.371E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 238:  k_eff = 1.007002   res = 2.354E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 239:  k_eff = 1.007010   res = 2.337E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 240:  k_eff = 1.007018   res = 2.320E-04  delta-k (pcm) = 0 D.R. = 0.9928
+[  NORMAL ]  Iteration 241:  k_eff = 1.007026   res = 2.304E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 242:  k_eff = 1.007034   res = 2.287E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 243:  k_eff = 1.007042   res = 2.271E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 244:  k_eff = 1.007049   res = 2.255E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 245:  k_eff = 1.007057   res = 2.239E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 246:  k_eff = 1.007064   res = 2.223E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 247:  k_eff = 1.007071   res = 2.207E-04  delta-k (pcm) = 0 D.R. = 0.9929
+[  NORMAL ]  Iteration 248:  k_eff = 1.007079   res = 2.192E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 249:  k_eff = 1.007086   res = 2.176E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 250:  k_eff = 1.007093   res = 2.161E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 251:  k_eff = 1.007100   res = 2.146E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 252:  k_eff = 1.007107   res = 2.131E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 253:  k_eff = 1.007114   res = 2.116E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 254:  k_eff = 1.007120   res = 2.101E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 255:  k_eff = 1.007127   res = 2.087E-04  delta-k (pcm) = 0 D.R. = 0.9930
+[  NORMAL ]  Iteration 256:  k_eff = 1.007134   res = 2.072E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 257:  k_eff = 1.007140   res = 2.058E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 258:  k_eff = 1.007147   res = 2.044E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 259:  k_eff = 1.007153   res = 2.030E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 260:  k_eff = 1.007159   res = 2.016E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 261:  k_eff = 1.007165   res = 2.002E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 262:  k_eff = 1.007172   res = 1.988E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 263:  k_eff = 1.007178   res = 1.974E-04  delta-k (pcm) = 0 D.R. = 0.9931
+[  NORMAL ]  Iteration 264:  k_eff = 1.007184   res = 1.961E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 265:  k_eff = 1.007190   res = 1.948E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 266:  k_eff = 1.007196   res = 1.934E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 267:  k_eff = 1.007202   res = 1.921E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 268:  k_eff = 1.007207   res = 1.908E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 269:  k_eff = 1.007213   res = 1.895E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 270:  k_eff = 1.007219   res = 1.882E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 271:  k_eff = 1.007224   res = 1.870E-04  delta-k (pcm) = 0 D.R. = 0.9932
+[  NORMAL ]  Iteration 272:  k_eff = 1.007230   res = 1.857E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 273:  k_eff = 1.007235   res = 1.844E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 274:  k_eff = 1.007241   res = 1.832E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 275:  k_eff = 1.007246   res = 1.820E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 276:  k_eff = 1.007251   res = 1.808E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 277:  k_eff = 1.007257   res = 1.796E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 278:  k_eff = 1.007262   res = 1.784E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 279:  k_eff = 1.007267   res = 1.772E-04  delta-k (pcm) = 0 D.R. = 0.9933
+[  NORMAL ]  Iteration 280:  k_eff = 1.007272   res = 1.760E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 281:  k_eff = 1.007277   res = 1.748E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 282:  k_eff = 1.007282   res = 1.737E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 283:  k_eff = 1.007287   res = 1.725E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 284:  k_eff = 1.007292   res = 1.714E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 285:  k_eff = 1.007297   res = 1.702E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 286:  k_eff = 1.007302   res = 1.691E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 287:  k_eff = 1.007307   res = 1.680E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 288:  k_eff = 1.007311   res = 1.669E-04  delta-k (pcm) = 0 D.R. = 0.9934
+[  NORMAL ]  Iteration 289:  k_eff = 1.007316   res = 1.658E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 290:  k_eff = 1.007321   res = 1.647E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 291:  k_eff = 1.007325   res = 1.637E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 292:  k_eff = 1.007330   res = 1.626E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 293:  k_eff = 1.007334   res = 1.615E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 294:  k_eff = 1.007339   res = 1.605E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 295:  k_eff = 1.007343   res = 1.595E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 296:  k_eff = 1.007347   res = 1.584E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 297:  k_eff = 1.007352   res = 1.574E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 298:  k_eff = 1.007356   res = 1.564E-04  delta-k (pcm) = 0 D.R. = 0.9935
+[  NORMAL ]  Iteration 299:  k_eff = 1.007360   res = 1.554E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 300:  k_eff = 1.007364   res = 1.544E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 301:  k_eff = 1.007369   res = 1.534E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 302:  k_eff = 1.007373   res = 1.524E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 303:  k_eff = 1.007377   res = 1.514E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 304:  k_eff = 1.007381   res = 1.505E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 305:  k_eff = 1.007385   res = 1.495E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 306:  k_eff = 1.007389   res = 1.486E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 307:  k_eff = 1.007393   res = 1.476E-04  delta-k (pcm) = 0 D.R. = 0.9936
+[  NORMAL ]  Iteration 308:  k_eff = 1.007397   res = 1.467E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 309:  k_eff = 1.007400   res = 1.457E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 310:  k_eff = 1.007404   res = 1.448E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 311:  k_eff = 1.007408   res = 1.439E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 312:  k_eff = 1.007412   res = 1.430E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 313:  k_eff = 1.007415   res = 1.421E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 314:  k_eff = 1.007419   res = 1.412E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 315:  k_eff = 1.007423   res = 1.403E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 316:  k_eff = 1.007426   res = 1.394E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 317:  k_eff = 1.007430   res = 1.386E-04  delta-k (pcm) = 0 D.R. = 0.9937
+[  NORMAL ]  Iteration 318:  k_eff = 1.007433   res = 1.377E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 319:  k_eff = 1.007437   res = 1.369E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 320:  k_eff = 1.007440   res = 1.360E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 321:  k_eff = 1.007444   res = 1.352E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 322:  k_eff = 1.007447   res = 1.343E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 323:  k_eff = 1.007451   res = 1.335E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 324:  k_eff = 1.007454   res = 1.327E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 325:  k_eff = 1.007457   res = 1.318E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 326:  k_eff = 1.007461   res = 1.310E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 327:  k_eff = 1.007464   res = 1.302E-04  delta-k (pcm) = 0 D.R. = 0.9938
+[  NORMAL ]  Iteration 328:  k_eff = 1.007467   res = 1.294E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 329:  k_eff = 1.007470   res = 1.286E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 330:  k_eff = 1.007473   res = 1.278E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 331:  k_eff = 1.007477   res = 1.271E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 332:  k_eff = 1.007480   res = 1.263E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 333:  k_eff = 1.007483   res = 1.255E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 334:  k_eff = 1.007486   res = 1.247E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 335:  k_eff = 1.007489   res = 1.240E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 336:  k_eff = 1.007492   res = 1.232E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 337:  k_eff = 1.007495   res = 1.225E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 338:  k_eff = 1.007498   res = 1.217E-04  delta-k (pcm) = 0 D.R. = 0.9939
+[  NORMAL ]  Iteration 339:  k_eff = 1.007501   res = 1.210E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 340:  k_eff = 1.007504   res = 1.203E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 341:  k_eff = 1.007507   res = 1.196E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 342:  k_eff = 1.007509   res = 1.188E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 343:  k_eff = 1.007512   res = 1.181E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 344:  k_eff = 1.007515   res = 1.174E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 345:  k_eff = 1.007518   res = 1.167E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 346:  k_eff = 1.007521   res = 1.160E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 347:  k_eff = 1.007523   res = 1.153E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 348:  k_eff = 1.007526   res = 1.146E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 349:  k_eff = 1.007529   res = 1.139E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 350:  k_eff = 1.007531   res = 1.133E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 351:  k_eff = 1.007534   res = 1.126E-04  delta-k (pcm) = 0 D.R. = 0.9940
+[  NORMAL ]  Iteration 352:  k_eff = 1.007537   res = 1.119E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 353:  k_eff = 1.007539   res = 1.113E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 354:  k_eff = 1.007542   res = 1.106E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 355:  k_eff = 1.007544   res = 1.099E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 356:  k_eff = 1.007547   res = 1.093E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 357:  k_eff = 1.007550   res = 1.087E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 358:  k_eff = 1.007552   res = 1.080E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 359:  k_eff = 1.007555   res = 1.074E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 360:  k_eff = 1.007557   res = 1.068E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 361:  k_eff = 1.007559   res = 1.061E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 362:  k_eff = 1.007562   res = 1.055E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 363:  k_eff = 1.007564   res = 1.049E-04  delta-k (pcm) = 0 D.R. = 0.9941
+[  NORMAL ]  Iteration 364:  k_eff = 1.007567   res = 1.043E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 365:  k_eff = 1.007569   res = 1.037E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 366:  k_eff = 1.007571   res = 1.031E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 367:  k_eff = 1.007574   res = 1.025E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 368:  k_eff = 1.007576   res = 1.019E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 369:  k_eff = 1.007578   res = 1.013E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 370:  k_eff = 1.007581   res = 1.007E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 371:  k_eff = 1.007583   res = 1.001E-04  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 372:  k_eff = 1.007585   res = 9.953E-05  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 373:  k_eff = 1.007587   res = 9.895E-05  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 374:  k_eff = 1.007590   res = 9.838E-05  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 375:  k_eff = 1.007592   res = 9.782E-05  delta-k (pcm) = 0 D.R. = 0.9942
+[  NORMAL ]  Iteration 376:  k_eff = 1.007594   res = 9.725E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 377:  k_eff = 1.007596   res = 9.670E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 378:  k_eff = 1.007598   res = 9.614E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 379:  k_eff = 1.007600   res = 9.559E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 380:  k_eff = 1.007602   res = 9.504E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 381:  k_eff = 1.007605   res = 9.450E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 382:  k_eff = 1.007607   res = 9.396E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 383:  k_eff = 1.007609   res = 9.343E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 384:  k_eff = 1.007611   res = 9.289E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 385:  k_eff = 1.007613   res = 9.237E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 386:  k_eff = 1.007615   res = 9.184E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 387:  k_eff = 1.007617   res = 9.132E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 388:  k_eff = 1.007619   res = 9.080E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 389:  k_eff = 1.007621   res = 9.029E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 390:  k_eff = 1.007623   res = 8.978E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 391:  k_eff = 1.007625   res = 8.927E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 392:  k_eff = 1.007626   res = 8.877E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 393:  k_eff = 1.007628   res = 8.827E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 394:  k_eff = 1.007630   res = 8.777E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 395:  k_eff = 1.007632   res = 8.728E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 396:  k_eff = 1.007634   res = 8.679E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 397:  k_eff = 1.007636   res = 8.630E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 398:  k_eff = 1.007638   res = 8.582E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 399:  k_eff = 1.007639   res = 8.534E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 400:  k_eff = 1.007641   res = 8.487E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 401:  k_eff = 1.007643   res = 8.439E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 402:  k_eff = 1.007645   res = 8.392E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 403:  k_eff = 1.007647   res = 8.345E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 404:  k_eff = 1.007648   res = 8.299E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 405:  k_eff = 1.007650   res = 8.253E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 406:  k_eff = 1.007652   res = 8.207E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 407:  k_eff = 1.007653   res = 8.162E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 408:  k_eff = 1.007655   res = 8.117E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 409:  k_eff = 1.007657   res = 8.072E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 410:  k_eff = 1.007659   res = 8.027E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 411:  k_eff = 1.007660   res = 7.983E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 412:  k_eff = 1.007662   res = 7.939E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 413:  k_eff = 1.007663   res = 7.895E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 414:  k_eff = 1.007665   res = 7.852E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 415:  k_eff = 1.007667   res = 7.809E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 416:  k_eff = 1.007668   res = 7.766E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 417:  k_eff = 1.007670   res = 7.723E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 418:  k_eff = 1.007671   res = 7.681E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 419:  k_eff = 1.007673   res = 7.639E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 420:  k_eff = 1.007674   res = 7.597E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 421:  k_eff = 1.007676   res = 7.556E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 422:  k_eff = 1.007678   res = 7.515E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 423:  k_eff = 1.007679   res = 7.474E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 424:  k_eff = 1.007681   res = 7.433E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 425:  k_eff = 1.007682   res = 7.393E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 426:  k_eff = 1.007684   res = 7.353E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 427:  k_eff = 1.007685   res = 7.313E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 428:  k_eff = 1.007686   res = 7.273E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 429:  k_eff = 1.007688   res = 7.234E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 430:  k_eff = 1.007689   res = 7.195E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 431:  k_eff = 1.007691   res = 7.156E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 432:  k_eff = 1.007692   res = 7.117E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 433:  k_eff = 1.007694   res = 7.079E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 434:  k_eff = 1.007695   res = 7.041E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 435:  k_eff = 1.007696   res = 7.003E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 436:  k_eff = 1.007698   res = 6.965E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 437:  k_eff = 1.007699   res = 6.928E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 438:  k_eff = 1.007700   res = 6.891E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 439:  k_eff = 1.007702   res = 6.854E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 440:  k_eff = 1.007703   res = 6.817E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 441:  k_eff = 1.007704   res = 6.781E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 442:  k_eff = 1.007706   res = 6.744E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 443:  k_eff = 1.007707   res = 6.708E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 444:  k_eff = 1.007708   res = 6.672E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 445:  k_eff = 1.007710   res = 6.637E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 446:  k_eff = 1.007711   res = 6.602E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 447:  k_eff = 1.007712   res = 6.566E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 448:  k_eff = 1.007713   res = 6.532E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 449:  k_eff = 1.007715   res = 6.497E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 450:  k_eff = 1.007716   res = 6.463E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 451:  k_eff = 1.007717   res = 6.428E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 452:  k_eff = 1.007718   res = 6.394E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 453:  k_eff = 1.007720   res = 6.360E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 454:  k_eff = 1.007721   res = 6.327E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 455:  k_eff = 1.007722   res = 6.294E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 456:  k_eff = 1.007723   res = 6.260E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 457:  k_eff = 1.007724   res = 6.227E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 458:  k_eff = 1.007726   res = 6.194E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 459:  k_eff = 1.007727   res = 6.162E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 460:  k_eff = 1.007728   res = 6.129E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 461:  k_eff = 1.007729   res = 6.097E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 462:  k_eff = 1.007730   res = 6.065E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 463:  k_eff = 1.007731   res = 6.033E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 464:  k_eff = 1.007732   res = 6.002E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 465:  k_eff = 1.007734   res = 5.970E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 466:  k_eff = 1.007735   res = 5.939E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 467:  k_eff = 1.007736   res = 5.908E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 468:  k_eff = 1.007737   res = 5.877E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 469:  k_eff = 1.007738   res = 5.846E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 470:  k_eff = 1.007739   res = 5.816E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 471:  k_eff = 1.007740   res = 5.785E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 472:  k_eff = 1.007741   res = 5.755E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 473:  k_eff = 1.007742   res = 5.725E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 474:  k_eff = 1.007743   res = 5.696E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 475:  k_eff = 1.007744   res = 5.666E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 476:  k_eff = 1.007745   res = 5.637E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 477:  k_eff = 1.007746   res = 5.607E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 478:  k_eff = 1.007747   res = 5.578E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 479:  k_eff = 1.007748   res = 5.550E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 480:  k_eff = 1.007749   res = 5.521E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 481:  k_eff = 1.007750   res = 5.492E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 482:  k_eff = 1.007751   res = 5.464E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 483:  k_eff = 1.007752   res = 5.436E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 484:  k_eff = 1.007753   res = 5.408E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 485:  k_eff = 1.007754   res = 5.380E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 486:  k_eff = 1.007755   res = 5.352E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 487:  k_eff = 1.007756   res = 5.324E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 488:  k_eff = 1.007757   res = 5.297E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 489:  k_eff = 1.007758   res = 5.270E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 490:  k_eff = 1.007759   res = 5.243E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 491:  k_eff = 1.007760   res = 5.216E-05  delta-k (pcm) = 0 D.R. = 0.9948
+[  NORMAL ]  Iteration 492:  k_eff = 1.007761   res = 5.189E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 493:  k_eff = 1.007762   res = 5.162E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 494:  k_eff = 1.007763   res = 5.136E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 495:  k_eff = 1.007764   res = 5.110E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 496:  k_eff = 1.007765   res = 5.084E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 497:  k_eff = 1.007766   res = 5.058E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 498:  k_eff = 1.007767   res = 5.032E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 499:  k_eff = 1.007767   res = 5.006E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 500:  k_eff = 1.007768   res = 4.981E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 501:  k_eff = 1.007769   res = 4.955E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 502:  k_eff = 1.007770   res = 4.930E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 503:  k_eff = 1.007771   res = 4.905E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 504:  k_eff = 1.007772   res = 4.880E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 505:  k_eff = 1.007773   res = 4.855E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 506:  k_eff = 1.007773   res = 4.830E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 507:  k_eff = 1.007774   res = 4.806E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 508:  k_eff = 1.007775   res = 4.782E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 509:  k_eff = 1.007776   res = 4.757E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 510:  k_eff = 1.007777   res = 4.733E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 511:  k_eff = 1.007778   res = 4.709E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 512:  k_eff = 1.007778   res = 4.685E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 513:  k_eff = 1.007779   res = 4.662E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 514:  k_eff = 1.007780   res = 4.638E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 515:  k_eff = 1.007781   res = 4.615E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 516:  k_eff = 1.007782   res = 4.591E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 517:  k_eff = 1.007782   res = 4.568E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 518:  k_eff = 1.007783   res = 4.545E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 519:  k_eff = 1.007784   res = 4.522E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 520:  k_eff = 1.007785   res = 4.500E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 521:  k_eff = 1.007785   res = 4.477E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 522:  k_eff = 1.007786   res = 4.455E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 523:  k_eff = 1.007787   res = 4.432E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 524:  k_eff = 1.007788   res = 4.410E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 525:  k_eff = 1.007788   res = 4.388E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 526:  k_eff = 1.007789   res = 4.366E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 527:  k_eff = 1.007790   res = 4.344E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 528:  k_eff = 1.007791   res = 4.322E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 529:  k_eff = 1.007791   res = 4.300E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 530:  k_eff = 1.007792   res = 4.279E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 531:  k_eff = 1.007793   res = 4.257E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 532:  k_eff = 1.007793   res = 4.236E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 533:  k_eff = 1.007794   res = 4.215E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 534:  k_eff = 1.007795   res = 4.194E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 535:  k_eff = 1.007796   res = 4.173E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 536:  k_eff = 1.007796   res = 4.152E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 537:  k_eff = 1.007797   res = 4.132E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 538:  k_eff = 1.007798   res = 4.111E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 539:  k_eff = 1.007798   res = 4.091E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 540:  k_eff = 1.007799   res = 4.070E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 541:  k_eff = 1.007800   res = 4.050E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 542:  k_eff = 1.007800   res = 4.030E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 543:  k_eff = 1.007801   res = 4.010E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 544:  k_eff = 1.007802   res = 3.990E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 545:  k_eff = 1.007802   res = 3.970E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 546:  k_eff = 1.007803   res = 3.950E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 547:  k_eff = 1.007804   res = 3.931E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 548:  k_eff = 1.007804   res = 3.911E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 549:  k_eff = 1.007805   res = 3.892E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 550:  k_eff = 1.007805   res = 3.872E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 551:  k_eff = 1.007806   res = 3.853E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 552:  k_eff = 1.007807   res = 3.834E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 553:  k_eff = 1.007807   res = 3.815E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 554:  k_eff = 1.007808   res = 3.796E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 555:  k_eff = 1.007808   res = 3.778E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 556:  k_eff = 1.007809   res = 3.759E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 557:  k_eff = 1.007810   res = 3.741E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 558:  k_eff = 1.007810   res = 3.722E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 559:  k_eff = 1.007811   res = 3.704E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 560:  k_eff = 1.007811   res = 3.686E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 561:  k_eff = 1.007812   res = 3.668E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 562:  k_eff = 1.007813   res = 3.650E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 563:  k_eff = 1.007813   res = 3.632E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 564:  k_eff = 1.007814   res = 3.614E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 565:  k_eff = 1.007814   res = 3.596E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 566:  k_eff = 1.007815   res = 3.579E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 567:  k_eff = 1.007816   res = 3.561E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 568:  k_eff = 1.007816   res = 3.543E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 569:  k_eff = 1.007817   res = 3.526E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 570:  k_eff = 1.007817   res = 3.509E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 571:  k_eff = 1.007818   res = 3.491E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 572:  k_eff = 1.007818   res = 3.474E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 573:  k_eff = 1.007819   res = 3.457E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 574:  k_eff = 1.007819   res = 3.440E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 575:  k_eff = 1.007820   res = 3.423E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 576:  k_eff = 1.007820   res = 3.407E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 577:  k_eff = 1.007821   res = 3.390E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 578:  k_eff = 1.007821   res = 3.373E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 579:  k_eff = 1.007822   res = 3.357E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 580:  k_eff = 1.007822   res = 3.340E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 581:  k_eff = 1.007823   res = 3.324E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 582:  k_eff = 1.007823   res = 3.308E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 583:  k_eff = 1.007824   res = 3.292E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 584:  k_eff = 1.007824   res = 3.276E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 585:  k_eff = 1.007825   res = 3.260E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 586:  k_eff = 1.007825   res = 3.244E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 587:  k_eff = 1.007826   res = 3.228E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 588:  k_eff = 1.007826   res = 3.213E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 589:  k_eff = 1.007827   res = 3.197E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 590:  k_eff = 1.007827   res = 3.181E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 591:  k_eff = 1.007828   res = 3.166E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 592:  k_eff = 1.007828   res = 3.151E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 593:  k_eff = 1.007829   res = 3.136E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 594:  k_eff = 1.007829   res = 3.120E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 595:  k_eff = 1.007830   res = 3.105E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 596:  k_eff = 1.007830   res = 3.090E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 597:  k_eff = 1.007831   res = 3.075E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 598:  k_eff = 1.007831   res = 3.060E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 599:  k_eff = 1.007832   res = 3.045E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 600:  k_eff = 1.007832   res = 3.031E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 601:  k_eff = 1.007833   res = 3.016E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 602:  k_eff = 1.007833   res = 3.001E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 603:  k_eff = 1.007834   res = 2.987E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 604:  k_eff = 1.007834   res = 2.972E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 605:  k_eff = 1.007834   res = 2.958E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 606:  k_eff = 1.007835   res = 2.944E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 607:  k_eff = 1.007835   res = 2.929E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 608:  k_eff = 1.007836   res = 2.915E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 609:  k_eff = 1.007836   res = 2.901E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 610:  k_eff = 1.007837   res = 2.887E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 611:  k_eff = 1.007837   res = 2.873E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 612:  k_eff = 1.007837   res = 2.859E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 613:  k_eff = 1.007838   res = 2.845E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 614:  k_eff = 1.007838   res = 2.831E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 615:  k_eff = 1.007839   res = 2.818E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 616:  k_eff = 1.007839   res = 2.804E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 617:  k_eff = 1.007840   res = 2.791E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 618:  k_eff = 1.007840   res = 2.777E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 619:  k_eff = 1.007840   res = 2.764E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 620:  k_eff = 1.007841   res = 2.751E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 621:  k_eff = 1.007841   res = 2.737E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 622:  k_eff = 1.007842   res = 2.724E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 623:  k_eff = 1.007842   res = 2.711E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 624:  k_eff = 1.007842   res = 2.698E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 625:  k_eff = 1.007843   res = 2.685E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 626:  k_eff = 1.007843   res = 2.672E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 627:  k_eff = 1.007844   res = 2.660E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 628:  k_eff = 1.007844   res = 2.647E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 629:  k_eff = 1.007844   res = 2.634E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 630:  k_eff = 1.007845   res = 2.621E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 631:  k_eff = 1.007845   res = 2.609E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 632:  k_eff = 1.007846   res = 2.596E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 633:  k_eff = 1.007846   res = 2.584E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 634:  k_eff = 1.007846   res = 2.571E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 635:  k_eff = 1.007847   res = 2.559E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 636:  k_eff = 1.007847   res = 2.547E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 637:  k_eff = 1.007847   res = 2.535E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 638:  k_eff = 1.007848   res = 2.523E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 639:  k_eff = 1.007848   res = 2.511E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 640:  k_eff = 1.007849   res = 2.499E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 641:  k_eff = 1.007849   res = 2.487E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 642:  k_eff = 1.007849   res = 2.475E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 643:  k_eff = 1.007850   res = 2.463E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 644:  k_eff = 1.007850   res = 2.452E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 645:  k_eff = 1.007850   res = 2.440E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 646:  k_eff = 1.007851   res = 2.428E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 647:  k_eff = 1.007851   res = 2.417E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 648:  k_eff = 1.007851   res = 2.405E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 649:  k_eff = 1.007852   res = 2.394E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 650:  k_eff = 1.007852   res = 2.382E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 651:  k_eff = 1.007852   res = 2.371E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 652:  k_eff = 1.007853   res = 2.360E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 653:  k_eff = 1.007853   res = 2.348E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 654:  k_eff = 1.007853   res = 2.337E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 655:  k_eff = 1.007854   res = 2.326E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 656:  k_eff = 1.007854   res = 2.315E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 657:  k_eff = 1.007854   res = 2.304E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 658:  k_eff = 1.007855   res = 2.293E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 659:  k_eff = 1.007855   res = 2.282E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 660:  k_eff = 1.007855   res = 2.271E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 661:  k_eff = 1.007856   res = 2.260E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 662:  k_eff = 1.007856   res = 2.249E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 663:  k_eff = 1.007856   res = 2.238E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 664:  k_eff = 1.007857   res = 2.228E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 665:  k_eff = 1.007857   res = 2.217E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 666:  k_eff = 1.007857   res = 2.206E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 667:  k_eff = 1.007858   res = 2.196E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 668:  k_eff = 1.007858   res = 2.186E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 669:  k_eff = 1.007858   res = 2.175E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 670:  k_eff = 1.007858   res = 2.165E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 671:  k_eff = 1.007859   res = 2.155E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 672:  k_eff = 1.007859   res = 2.145E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 673:  k_eff = 1.007859   res = 2.134E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 674:  k_eff = 1.007860   res = 2.124E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 675:  k_eff = 1.007860   res = 2.114E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 676:  k_eff = 1.007860   res = 2.104E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 677:  k_eff = 1.007860   res = 2.094E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 678:  k_eff = 1.007861   res = 2.084E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 679:  k_eff = 1.007861   res = 2.075E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 680:  k_eff = 1.007861   res = 2.065E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 681:  k_eff = 1.007862   res = 2.055E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 682:  k_eff = 1.007862   res = 2.045E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 683:  k_eff = 1.007862   res = 2.036E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 684:  k_eff = 1.007862   res = 2.026E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 685:  k_eff = 1.007863   res = 2.017E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 686:  k_eff = 1.007863   res = 2.007E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 687:  k_eff = 1.007863   res = 1.998E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 688:  k_eff = 1.007864   res = 1.988E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 689:  k_eff = 1.007864   res = 1.979E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 690:  k_eff = 1.007864   res = 1.970E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 691:  k_eff = 1.007864   res = 1.960E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 692:  k_eff = 1.007865   res = 1.951E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 693:  k_eff = 1.007865   res = 1.942E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 694:  k_eff = 1.007865   res = 1.933E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 695:  k_eff = 1.007865   res = 1.924E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 696:  k_eff = 1.007866   res = 1.915E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 697:  k_eff = 1.007866   res = 1.906E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 698:  k_eff = 1.007866   res = 1.897E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 699:  k_eff = 1.007867   res = 1.888E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 700:  k_eff = 1.007867   res = 1.879E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 701:  k_eff = 1.007867   res = 1.870E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 702:  k_eff = 1.007867   res = 1.861E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 703:  k_eff = 1.007868   res = 1.853E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 704:  k_eff = 1.007868   res = 1.844E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 705:  k_eff = 1.007868   res = 1.835E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 706:  k_eff = 1.007868   res = 1.826E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 707:  k_eff = 1.007869   res = 1.818E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 708:  k_eff = 1.007869   res = 1.809E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 709:  k_eff = 1.007869   res = 1.801E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 710:  k_eff = 1.007869   res = 1.792E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 711:  k_eff = 1.007870   res = 1.784E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 712:  k_eff = 1.007870   res = 1.775E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 713:  k_eff = 1.007870   res = 1.767E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 714:  k_eff = 1.007870   res = 1.758E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 715:  k_eff = 1.007871   res = 1.750E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 716:  k_eff = 1.007871   res = 1.742E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 717:  k_eff = 1.007871   res = 1.733E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 718:  k_eff = 1.007871   res = 1.725E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 719:  k_eff = 1.007871   res = 1.717E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 720:  k_eff = 1.007872   res = 1.709E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 721:  k_eff = 1.007872   res = 1.701E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 722:  k_eff = 1.007872   res = 1.693E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 723:  k_eff = 1.007872   res = 1.685E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 724:  k_eff = 1.007872   res = 1.677E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 725:  k_eff = 1.007873   res = 1.669E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 726:  k_eff = 1.007873   res = 1.661E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 727:  k_eff = 1.007873   res = 1.654E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 728:  k_eff = 1.007873   res = 1.646E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 729:  k_eff = 1.007874   res = 1.638E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 730:  k_eff = 1.007874   res = 1.631E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 731:  k_eff = 1.007874   res = 1.623E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 732:  k_eff = 1.007874   res = 1.615E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 733:  k_eff = 1.007874   res = 1.608E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 734:  k_eff = 1.007875   res = 1.600E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 735:  k_eff = 1.007875   res = 1.593E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 736:  k_eff = 1.007875   res = 1.585E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 737:  k_eff = 1.007875   res = 1.578E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 738:  k_eff = 1.007875   res = 1.571E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 739:  k_eff = 1.007876   res = 1.563E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 740:  k_eff = 1.007876   res = 1.556E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 741:  k_eff = 1.007876   res = 1.549E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 742:  k_eff = 1.007876   res = 1.542E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 743:  k_eff = 1.007876   res = 1.534E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 744:  k_eff = 1.007876   res = 1.527E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 745:  k_eff = 1.007877   res = 1.520E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 746:  k_eff = 1.007877   res = 1.513E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 747:  k_eff = 1.007877   res = 1.506E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 748:  k_eff = 1.007877   res = 1.499E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 749:  k_eff = 1.007877   res = 1.492E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 750:  k_eff = 1.007878   res = 1.485E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 751:  k_eff = 1.007878   res = 1.478E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 752:  k_eff = 1.007878   res = 1.471E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 753:  k_eff = 1.007878   res = 1.464E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 754:  k_eff = 1.007878   res = 1.457E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 755:  k_eff = 1.007879   res = 1.450E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 756:  k_eff = 1.007879   res = 1.444E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 757:  k_eff = 1.007879   res = 1.437E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 758:  k_eff = 1.007879   res = 1.430E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 759:  k_eff = 1.007879   res = 1.423E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 760:  k_eff = 1.007879   res = 1.417E-05  delta-k (pcm) = 0 D.R. = 0.9957
+[  NORMAL ]  Iteration 761:  k_eff = 1.007880   res = 1.410E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 762:  k_eff = 1.007880   res = 1.404E-05  delta-k (pcm) = 0 D.R. = 0.9957
+[  NORMAL ]  Iteration 763:  k_eff = 1.007880   res = 1.397E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 764:  k_eff = 1.007880   res = 1.391E-05  delta-k (pcm) = 0 D.R. = 0.9958
+[  NORMAL ]  Iteration 765:  k_eff = 1.007880   res = 1.384E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 766:  k_eff = 1.007880   res = 1.378E-05  delta-k (pcm) = 0 D.R. = 0.9957
+[  NORMAL ]  Iteration 767:  k_eff = 1.007881   res = 1.371E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 768:  k_eff = 1.007881   res = 1.365E-05  delta-k (pcm) = 0 D.R. = 0.9956
+[  NORMAL ]  Iteration 769:  k_eff = 1.007881   res = 1.359E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 770:  k_eff = 1.007881   res = 1.353E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 771:  k_eff = 1.007881   res = 1.346E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 772:  k_eff = 1.007881   res = 1.340E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 773:  k_eff = 1.007882   res = 1.334E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 774:  k_eff = 1.007882   res = 1.328E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 775:  k_eff = 1.007882   res = 1.321E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 776:  k_eff = 1.007882   res = 1.315E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 777:  k_eff = 1.007882   res = 1.309E-05  delta-k (pcm) = 0 D.R. = 0.9956
+[  NORMAL ]  Iteration 778:  k_eff = 1.007882   res = 1.303E-05  delta-k (pcm) = 0 D.R. = 0.9951
+[  NORMAL ]  Iteration 779:  k_eff = 1.007883   res = 1.297E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 780:  k_eff = 1.007883   res = 1.290E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 781:  k_eff = 1.007883   res = 1.285E-05  delta-k (pcm) = 0 D.R. = 0.9958
+[  NORMAL ]  Iteration 782:  k_eff = 1.007883   res = 1.278E-05  delta-k (pcm) = 0 D.R. = 0.9949
+[  NORMAL ]  Iteration 783:  k_eff = 1.007883   res = 1.273E-05  delta-k (pcm) = 0 D.R. = 0.9959
+[  NORMAL ]  Iteration 784:  k_eff = 1.007883   res = 1.266E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 785:  k_eff = 1.007884   res = 1.261E-05  delta-k (pcm) = 0 D.R. = 0.9959
+[  NORMAL ]  Iteration 786:  k_eff = 1.007884   res = 1.255E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 787:  k_eff = 1.007884   res = 1.250E-05  delta-k (pcm) = 0 D.R. = 0.9960
+[  NORMAL ]  Iteration 788:  k_eff = 1.007884   res = 1.243E-05  delta-k (pcm) = 0 D.R. = 0.9946
+[  NORMAL ]  Iteration 789:  k_eff = 1.007884   res = 1.238E-05  delta-k (pcm) = 0 D.R. = 0.9961
+[  NORMAL ]  Iteration 790:  k_eff = 1.007884   res = 1.231E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 791:  k_eff = 1.007885   res = 1.227E-05  delta-k (pcm) = 0 D.R. = 0.9964
+[  NORMAL ]  Iteration 792:  k_eff = 1.007885   res = 1.220E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 793:  k_eff = 1.007885   res = 1.215E-05  delta-k (pcm) = 0 D.R. = 0.9964
+[  NORMAL ]  Iteration 794:  k_eff = 1.007885   res = 1.208E-05  delta-k (pcm) = 0 D.R. = 0.9943
+[  NORMAL ]  Iteration 795:  k_eff = 1.007885   res = 1.204E-05  delta-k (pcm) = 0 D.R. = 0.9964
+[  NORMAL ]  Iteration 796:  k_eff = 1.007885   res = 1.197E-05  delta-k (pcm) = 0 D.R. = 0.9944
+[  NORMAL ]  Iteration 797:  k_eff = 1.007886   res = 1.193E-05  delta-k (pcm) = 0 D.R. = 0.9963
+[  NORMAL ]  Iteration 798:  k_eff = 1.007886   res = 1.186E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 799:  k_eff = 1.007886   res = 1.182E-05  delta-k (pcm) = 0 D.R. = 0.9963
+[  NORMAL ]  Iteration 800:  k_eff = 1.007886   res = 1.175E-05  delta-k (pcm) = 0 D.R. = 0.9945
+[  NORMAL ]  Iteration 801:  k_eff = 1.007886   res = 1.171E-05  delta-k (pcm) = 0 D.R. = 0.9962
+[  NORMAL ]  Iteration 802:  k_eff = 1.007886   res = 1.164E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 803:  k_eff = 1.007886   res = 1.160E-05  delta-k (pcm) = 0 D.R. = 0.9960
+[  NORMAL ]  Iteration 804:  k_eff = 1.007887   res = 1.154E-05  delta-k (pcm) = 0 D.R. = 0.9947
+[  NORMAL ]  Iteration 805:  k_eff = 1.007887   res = 1.149E-05  delta-k (pcm) = 0 D.R. = 0.9959
+[  NORMAL ]  Iteration 806:  k_eff = 1.007887   res = 1.143E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 807:  k_eff = 1.007887   res = 1.138E-05  delta-k (pcm) = 0 D.R. = 0.9957
+[  NORMAL ]  Iteration 808:  k_eff = 1.007887   res = 1.133E-05  delta-k (pcm) = 0 D.R. = 0.9950
+[  NORMAL ]  Iteration 809:  k_eff = 1.007887   res = 1.128E-05  delta-k (pcm) = 0 D.R. = 0.9956
+[  NORMAL ]  Iteration 810:  k_eff = 1.007888   res = 1.122E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 811:  k_eff = 1.007888   res = 1.117E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 812:  k_eff = 1.007888   res = 1.112E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 813:  k_eff = 1.007888   res = 1.107E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 814:  k_eff = 1.007888   res = 1.101E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 815:  k_eff = 1.007888   res = 1.096E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 816:  k_eff = 1.007888   res = 1.091E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 817:  k_eff = 1.007889   res = 1.086E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 818:  k_eff = 1.007889   res = 1.081E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 819:  k_eff = 1.007889   res = 1.076E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 820:  k_eff = 1.007889   res = 1.071E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 821:  k_eff = 1.007889   res = 1.066E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 822:  k_eff = 1.007889   res = 1.061E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 823:  k_eff = 1.007889   res = 1.056E-05  delta-k (pcm) = 0 D.R. = 0.9952
+[  NORMAL ]  Iteration 824:  k_eff = 1.007890   res = 1.051E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 825:  k_eff = 1.007890   res = 1.046E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 826:  k_eff = 1.007890   res = 1.041E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 827:  k_eff = 1.007890   res = 1.037E-05  delta-k (pcm) = 0 D.R. = 0.9955
+[  NORMAL ]  Iteration 828:  k_eff = 1.007890   res = 1.032E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 829:  k_eff = 1.007890   res = 1.027E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 830:  k_eff = 1.007890   res = 1.022E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 831:  k_eff = 1.007890   res = 1.018E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 832:  k_eff = 1.007891   res = 1.013E-05  delta-k (pcm) = 0 D.R. = 0.9953
+[  NORMAL ]  Iteration 833:  k_eff = 1.007891   res = 1.008E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 834:  k_eff = 1.007891   res = 1.003E-05  delta-k (pcm) = 0 D.R. = 0.9954
+[  NORMAL ]  Iteration 835:  k_eff = 1.007891   res = 9.988E-06  delta-k (pcm) = 0 D.R. = 0.9954
+[  TITLE  ]  ************************************************************************************************************************
+[  TITLE  ]                                                       TIMING REPORT                                                     
+[  TITLE  ]  ************************************************************************************************************************
+[  RESULT ]  Total Track Generation & Segmentation Time...........1.0373E+01 sec
+[  RESULT ]  Total time to solution...............................7.1920E+03 sec
+[  RESULT ]    Solver initialization..............................4.0861E+01 sec
+[  RESULT ]    Transport Sweep....................................7.0220E+03 sec
+[  RESULT ]  Integration time by segment-group-thread (sweep).....8.7340E-09 sec
+[  RESULT ]  Integration time by segment-group-thread (total).....8.9454E-09 sec
+[SEPARATOR]  ------------------------------------------------------------------------------------------------------------------------
+[  RESULT ]             # tracks          # segments          # FSRs
+[SEPARATOR]  ------------------------------------------------------------------------------------------------------------------------
+[  RESULT ]             1518500           549550040           237193           
+[SEPARATOR]  ------------------------------------------------------------------------------------------------------------------------
+[  NORMAL ]  FSR fission-rate data written to
+[  NORMAL ]  ...  /fp/homes01/u01/ec-teresm/Master_Thesis/BANDI60/OpenMOC_model/log/fsr_fission_a16_p2_s0p5_l2p5.csv
+[  TITLE  ]  ************************************************************************************************************************
+[  TITLE  ]                                                          Finished                                                        
+[  TITLE  ]  ************************************************************************************************************************

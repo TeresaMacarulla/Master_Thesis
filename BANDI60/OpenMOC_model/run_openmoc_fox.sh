@@ -9,7 +9,7 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G
 
-#SBATCH --time=0-2:00:00
+#SBATCH --time=0-8:00:00
 
 #SBATCH --output=log/openmoc_fox_%j.out
 #SBATCH --error=log/openmoc_fox_%j.err
@@ -52,7 +52,7 @@ python -u core_run.py \
     -a 4 \
     -p 2 \
     -s 2.5 \
-    -l 1 \
+    -l 2.5 \
     -t "$SLURM_CPUS_PER_TASK" \
     -i 1000 \
     -c 1e-5
