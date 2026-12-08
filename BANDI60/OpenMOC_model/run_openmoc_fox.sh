@@ -54,7 +54,7 @@ python -u core_run.py \
     -s 2.5 \
     -l 2.5 \
     -t "$SLURM_CPUS_PER_TASK" \
-    -i 1000 \
+    -i 1500 \
     -c 1e-5
 
 

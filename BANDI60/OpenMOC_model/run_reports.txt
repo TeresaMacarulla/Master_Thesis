@@ -68,12 +68,19 @@
 # SENSITIVITY CPUs WITH FOX:
 07/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 32 -i 1000 -c 1e-5 : not converged k_eff = 1.123565 : FSR 3967032 : track/ segment generation [s] = 4.5797E+00 : total time [s] = 1.3061E+03 
 07/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 16 -i 1000 -c 1e-5 : not converged k_eff = 1.123565 : FSR 3967032 : track/ segment generation [s] = 3.3675E+00 : total time [s] = 8.0165E+02
-*/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1000 -c 1e-5 : not converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
+07/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1000 -c 1e-5 : not converged k_eff = 1.123565 : FSR 3967032 : track/ segment generation [s] = 5.0293E+00 : total time [s] = 1.2138E+03
 07/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 4 -i 1000 -c 1e-5 : not converged k_eff = 1.123565 : FSR 3967032 : track/ segment generation [s] = 7.8189E+00 : total time [s] = 1.7067E+03
 
 
 # =============================================================================
-# FOX  CPUs: SEVERAL FSR WITH 5CM SPACING FOR THE ACTIVE CORE
+# FOX 8 CPUs: SEVERAL FSR WITH 5CM SPACING FOR THE ACTIVE CORE
 # =============================================================================
+
+# SENSITIVITY Z-SPACING: axial ray spacing (-l)
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 0.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.123358 : FSR 3967032 : track/ segment generation [s] = 4.6469E+00 : total time [s] = 3.2349E+03 
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 1 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.123468 : FSR 3967032 : track/ segment generation [s] = 4.5425E+00 : total time [s] = 1.9115E+03
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
+0*/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 5 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
+0*/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 8 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
 
 

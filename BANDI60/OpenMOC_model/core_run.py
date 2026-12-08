@@ -21,7 +21,7 @@ import openmoc
 import openmoc.log as log
 from openmoc import plotter as plotter
 from openmoc.options import Options
-from geometry import geometry
+from geometry import geometry, ACTIVE_HEIGHT, AXIAL_FSR_HEIGHT
 from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
@@ -90,8 +90,12 @@ solver.computeEigenvalue(max_iters)
 solver.printTimerReport()
 
 ###############################################################################
-#                  Export FSR fission-rate information
+#                  Calculate and export axial power distribution
 ###############################################################################
+
+log.py_printf('NORMAL', 'Calculating axial power distribution...')
+
+# Obtain volume-integrated fission rates for all FSRs
 
 num_fsrs = geometry.getNumFSRs()
 
@@ -100,44 +104,161 @@ fission_rates = np.asarray(
     dtype=float
 )
 
-fsr_id = np.arange(num_fsrs)
+if not np.all(np.isfinite(fission_rates)):
+    raise ValueError("Non-finite FSR fission rates detected.")
+if np.any(fission_rates < 0.0):
+    raise ValueError("Negative FSR fission rates detected.")
 
-x = np.empty(num_fsrs)
-y = np.empty(num_fsrs)
-z = np.empty(num_fsrs)
-volume = np.empty(num_fsrs)
+# Obtain the physical axial boundaries of the active core
 
-for i in range(num_fsrs):
-    centroid = geometry.getFSRCentroid(i)
+active_z_min = -ACTIVE_HEIGHT / 2.0
+active_z_max = +ACTIVE_HEIGHT / 2.0
 
-    x[i] = centroid.getX()
-    y[i] = centroid.getY()
-    z[i] = centroid.getZ()
-    volume[i] = solver.getFSRVolume(i)
+all_z_edges = np.asarray(
+    geometry.getUniqueZHeights(True),
+    dtype=float
+)
+all_z_edges = np.unique(all_z_edges)
+z_edges = all_z_edges[
+    (all_z_edges >= active_z_min) &
+    (all_z_edges <= active_z_max)
+]
 
-data = np.column_stack((fsr_id, x, y, z, volume, fission_rates))
+if (
+    z_edges.size < 2
+    or not np.isclose(z_edges[0], active_z_min)
+    or not np.isclose(z_edges[-1], active_z_max)
+):
+    raise ValueError(
+        "The axial FSR mesh does not cover the active core correctly."
+    )
+
+widths = np.diff(z_edges)
+
+if np.any(widths <= 0.0):
+    raise ValueError("Invalid axial interval widths.")
+if not np.allclose(widths, AXIAL_FSR_HEIGHT):
+    raise ValueError(
+        "The effective axial FSR widths differ from the requested height."
+    )
+
+num_axial = len(z_edges) - 1
+z_mid = 0.5 * (z_edges[:-1] + z_edges[1:])
+core_height = z_mid - active_z_min
+
+# Extract axial centroids of fission-producing FSRs
+
+fission_ids = np.flatnonzero(fission_rates > 0.0)
+
+if fission_ids.size == 0:
+    raise RuntimeError("No fission-producing FSRs found.")
+
+z_fission = np.empty(fission_ids.size, dtype=float)
+
+for j, fsr_id in enumerate(fission_ids):
+    centroid = geometry.getFSRCentroid(int(fsr_id))
+    z_fission[j] = centroid.getZ()
+
+active_fission_rates = fission_rates[fission_ids]
+
+if not np.all(np.isfinite(z_fission)):
+    raise ValueError("Non-finite FSR centroid coordinates detected.")
+
+if np.any(
+    (z_fission < active_z_min) |
+    (z_fission > active_z_max)
+):
+    raise ValueError(
+        "Fission-producing FSRs found outside the active core."
+    )
+
+# Integrate FSR fission rates over the physical axial intervals
+
+axial_fission_rate, _ = np.histogram(
+    z_fission,
+    bins=z_edges,
+    weights=active_fission_rates
+)
+
+fsr_counts, _ = np.histogram(
+    z_fission,
+    bins=z_edges
+)
+
+# Verify conservation of the integrated fission rate
+total_fission = np.sum(active_fission_rates)
+
+if not np.isclose(
+    np.sum(axial_fission_rate),
+    total_fission,
+    rtol=1e-10,
+    atol=0.0
+):
+    raise RuntimeError(
+        "Fission-rate conservation failed during axial integration."
+    )
+
+if np.any(fsr_counts == 0):
+    raise RuntimeError(
+        "At least one active axial layer contains no fission-producing FSRs."
+    )
+
+# Normalize axial power to the mean power per unit core height
+
+axial_rate_density = axial_fission_rate / widths
+mean_rate_density = total_fission / ACTIVE_HEIGHT
+normalized_power = axial_rate_density / mean_rate_density
+weighted_mean = (
+    np.sum(normalized_power * widths) / ACTIVE_HEIGHT
+)
+
+if not np.isclose(weighted_mean, 1.0):
+    raise RuntimeError("Axial power normalization failed.")
+
+# Export the axial power distribution
 
 tag = (
     f"a{num_azim}_p{num_polar}_"
-    f"s{azim_spacing:g}_l{polar_spacing:g}"
+    f"s{azim_spacing:g}_l{polar_spacing:g}_"
+    f"dz{AXIAL_FSR_HEIGHT:g}"
 ).replace(".", "p")
 
-output_file = LOG_DIR / f"fsr_fission_{tag}.csv"
+FISSION_DIR = LOG_DIR / "fission"
+FISSION_DIR.mkdir(parents=True, exist_ok=True)
+
+output_file = (
+    FISSION_DIR / f"axial_power_openmoc_{tag}.csv"
+)
+
+data = np.column_stack((
+    z_edges[:-1],
+    z_edges[1:],
+    z_mid,
+    core_height,
+    axial_fission_rate,
+    normalized_power,
+    fsr_counts
+))
 
 np.savetxt(
     output_file,
     data,
     delimiter=",",
     header=(
-        "fsr_id,x_cm,y_cm,z_cm,"
-        "volume_cm3,fission_rate"
+        "z_lower_cm,z_upper_cm,z_mid_cm,"
+        "core_height_cm,fission_rate,"
+        "normalized_axial_power,fsr_count"
     ),
-    comments=""
+    comments="",
+    fmt=[
+        "%.8f", "%.8f", "%.8f", "%.8f",
+        "%.12e", "%.12e", "%d"
+    ]
 )
 
 log.py_printf(
     'NORMAL',
-    'FSR fission-rate data written to %s',
+    'Axial power distribution written to %s',
     str(output_file)
 )
 
