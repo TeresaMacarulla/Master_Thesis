@@ -1,0 +1,69 @@
+Starting job 4568736 on c1-28 on Fox at Tue Dec 8 20:14:36 CET 2026
+
+============================================================
+BANDI-60 OpenMOC calculation
+============================================================
+Date:              Tue Dec  8 08:14:37 PM CET 2026
+Hostname:          c1-28.fox
+Working directory: /fp/homes01/u01/ec-teresm/Master_Thesis/BANDI60/OpenMOC_model
+Python:            /fp/homes01/u01/ec-teresm/envs/openmoc-env/bin/python
+OpenMOC:           /fp/homes01/u01/ec-teresm/envs/openmoc-env/lib/python3.7/site-packages/openmoc/__init__.py
+SLURM job ID:      4568736
+CPUs allocated:    8
+OMP threads:       8
+============================================================
+[  NORMAL ]  Importing BANDI-60 materials from HDF5...
+[  NORMAL ]  Creating pin-cell universes...
+[  NORMAL ]  Creating five BANDI-60 Pyrex assembly types...
+[  NORMAL ]  Creating BANDI-60 OpenMOC geometry...
+[  NORMAL ]  Set global axial mesh of width 5.0000 cm
+[  NORMAL ]  Initializing flat source regions...
+[  NORMAL ]  BANDI-60 geometry: 52 FAs; FA counts = 5%:8, 10%:12, 25%:16,
+[  NORMAL ]  ...  35%:12, 40%:4
+[  NORMAL ]  Each FA: 240 fuel pins, 24 Pyrex pins, 24 guide tubes, 1
+[  NORMAL ]  ...  instrument tube
+[  NORMAL ]  Pin pitch = 1.260 cm; FA pitch = 21.500 cm; active height = 200.0 c
+[  NORMAL ]  Initializing the track generator...
+[  NORMAL ]  CPUs on rank 0 process: 97 97 98 98 98 98 99 99 
+[  NORMAL ]  Initializing 2D tracks...
+[  NORMAL ]  Initializing 2D tracks reflections...
+[  NORMAL ]  Initializing 2D tracks array...
+[  NORMAL ]  Initializing 3D tracks...
+[  NORMAL ]  RMS polar angle correction 0.389844 %
+[  NORMAL ]  Max polar angle correction 0.389844 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 0.00 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 9.97 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 19.94 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 29.91 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 39.88 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 49.86 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 59.83 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 69.80 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 79.77 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 89.74 %
+[  NORMAL ]  Progress Initializing 3D Tracks: 99.93 %
+[  NORMAL ]  3D Tracks in domain: 404120
+[  NORMAL ]  Ray tracing for axially extruded track segmentation...
+[  NORMAL ]  Progress Segmenting 2D Tracks: 0.07 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 10.04 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 20.01 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 29.99 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 39.96 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 49.93 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 59.90 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 69.87 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 79.84 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 89.81 %
+[  NORMAL ]  Progress Segmenting 2D Tracks: 100.00 %
+[  NORMAL ]  Initializing FSRs axially...
+[  NORMAL ]  Initializing 3D FSRs in axially extruded regions...
+[  NORMAL ]  Progress initializing 3D FSRs: 0.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 10.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 20.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 30.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 40.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 50.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 60.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 70.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 80.00 %
+[  NORMAL ]  Progress initializing 3D FSRs: 90.00 %

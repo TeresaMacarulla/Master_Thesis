@@ -79,8 +79,16 @@
 # SENSITIVITY Z-SPACING: axial ray spacing (-l)
 08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 0.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.123358 : FSR 3967032 : track/ segment generation [s] = 4.6469E+00 : total time [s] = 3.2349E+03 
 08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 1 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.123468 : FSR 3967032 : track/ segment generation [s] = 4.5425E+00 : total time [s] = 1.9115E+03
-08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
-0*/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 5 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
-0*/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 8 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] = 
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.124126 : FSR 3967032 : track/ segment generation [s] = 4.4225E+00 : total time [s] = 1.1954E+03 
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.125744 : FSR 3967032 : track/ segment generation [s] = 4.8233E+00 : total time [s] = 1.0540E+03
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 8 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.128261 : FSR 3967032 : track/ segment generation [s] = 4.3946E+00 : total time [s] = 8.6768E+02
+
+# SENSITIVITY POLAR ANGLES: number of polar angles (-p)
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.124126 : FSR 3967032 : track/ segment generation [s] = 4.4225E+00 : total time [s] = 1.1954E+03 
+08/12/2026 python core_run.py -a 4 -p 4 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.126757 : FSR 3967032 : track/ segment generation [s] = 4.4962E+00 : total time [s] = 2.0604E+03
+08/12/2026 python core_run.py -a 4 -p 6 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.126793 : FSR 3967032 : track/ segment generation [s] = 4.6137E+00 : total time [s] = 2.8132E+03
+
+# SENSITIVITY AZIMUTAL SPACING: track spacing (-s)
+08/12/2026 python core_run.py -a 4 -p 2 -s 0.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] =  
 
 
