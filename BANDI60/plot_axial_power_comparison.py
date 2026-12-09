@@ -11,7 +11,7 @@ BANDI60/
 ├── OpenMOC_model/
 │   └── log/
 |       └── fission/
-│           └── fsr_fission_*.csv
+│           └── axial_power_openmoc_*.csv
 └── plots/
     └── axial_power_comparison.pdf
 
@@ -44,9 +44,7 @@ ACTIVE_Z_MIN = -100.0  # cm
 ACTIVE_Z_MAX = 100.0   # cm
 
 OPENMC_PATTERN = "axial_power_openmc_*.csv"
-OPENMOC_PATTERN = "fsr_fission_*.csv"
-
-OUTPUT_FILENAME = "axial_power_comparison.pdf"
+OPENMOC_PATTERN = "axial_power_openmoc_a4_p2_s2p5_l*_dz5.csv"
 
 
 # =============================================================================
@@ -60,8 +58,6 @@ OPENMOC_LOG_DIR = BASE_DIR / "OpenMOC_model" / "log" / "fission"
 
 PLOTS_DIR = BASE_DIR / "plots"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
-
-OUTPUT_PDF = PLOTS_DIR / OUTPUT_FILENAME
 
 
 # =============================================================================
@@ -88,7 +84,6 @@ def find_single_file(folder, pattern, label):
 
     return matches[0]
 
-
 def load_named_csv(path):
     """Load a CSV with a header row and preserve column names."""
     data = np.genfromtxt(
@@ -100,7 +95,6 @@ def load_named_csv(path):
     )
     return np.atleast_1d(data)
 
-
 def require_columns(data, required, path):
     """Check that all required named columns are present."""
     available = set(data.dtype.names or ())
@@ -111,39 +105,6 @@ def require_columns(data, required, path):
             f"{path.name} is missing required columns: {missing}\n"
             f"Available columns: {sorted(available)}"
         )
-
-
-def infer_bin_widths_from_centers(z, lower_bound, upper_bound):
-    """
-    Estimate the axial interval represented by each sorted z-center.
-
-    Interior boundaries are halfway between neighboring centers.
-    The first and last boundaries are fixed at the active-core limits.
-    """
-    z = np.asarray(z, dtype=float)
-
-    if z.size < 2:
-        raise ValueError(
-            "At least two axial z levels are required to infer an axial profile."
-        )
-
-    if np.any(np.diff(z) <= 0.0):
-        raise ValueError("Axial z coordinates must be strictly increasing.")
-
-    edges = np.empty(z.size + 1, dtype=float)
-    edges[0] = lower_bound
-    edges[-1] = upper_bound
-    edges[1:-1] = 0.5 * (z[:-1] + z[1:])
-
-    widths = np.diff(edges)
-
-    if np.any(widths <= 0.0):
-        raise ValueError(
-            "Could not construct positive axial intervals from OpenMOC z-centers."
-        )
-
-    return widths
-
 
 def normalize_integrated_axial_rates(rates, widths):
     """
@@ -169,13 +130,19 @@ def normalize_integrated_axial_rates(rates, widths):
 
     return axial_rate_density / weighted_mean
 
-
 # =============================================================================
-# OPENMC
+# AXIAL POWER PROFILE READER
 # =============================================================================
 
-def read_openmc_profile(path):
-    """Read the already axially binned OpenMC fission-rate file."""
+def read_axial_profile(path):
+    """
+    Read an axially integrated fission-rate distribution
+    from either OpenMC or OpenMOC.
+
+    The physical axial interval boundaries are explicitly
+    defined in the CSV file.
+    """
+
     data = load_named_csv(path)
 
     require_columns(
@@ -186,116 +153,104 @@ def read_openmc_profile(path):
             "z_mid_cm",
             "core_height_cm",
             "fission_rate",
+            "normalized_axial_power",
         ],
         path,
     )
 
-    order = np.argsort(data["core_height_cm"])
+    # Sort intervals from bottom to top
+    order = np.argsort(data["z_lower_cm"])
 
-    core_height = np.asarray(data["core_height_cm"][order], dtype=float)
-    fission_rate = np.asarray(data["fission_rate"][order], dtype=float)
-
-    widths = (
-        np.asarray(data["z_upper_cm"][order], dtype=float)
-        - np.asarray(data["z_lower_cm"][order], dtype=float)
+    z_lower = np.asarray(
+        data["z_lower_cm"][order], dtype=float
     )
+    z_upper = np.asarray(
+        data["z_upper_cm"][order], dtype=float
+    )
+    z_mid = np.asarray(
+        data["z_mid_cm"][order], dtype=float
+    )
+    core_height = np.asarray(
+        data["core_height_cm"][order], dtype=float
+    )
+    fission_rate = np.asarray(
+        data["fission_rate"][order], dtype=float
+    )
+    stored_power = np.asarray(
+        data["normalized_axial_power"][order],
+        dtype=float
+    )
+
+    # Validate the axial mesh and fission rates
+
+    for values in (z_lower, z_upper, z_mid, core_height, fission_rate, stored_power):
+        if not np.all(np.isfinite(values)):
+            raise ValueError(
+                f"Non-finite values detected in {path.name}"
+            )
+
+    widths = z_upper - z_lower
+
+    if np.any(widths <= 0.0):
+        raise ValueError(
+            f"Invalid axial interval widths in {path.name}"
+        )
+
+    if not np.allclose(z_lower[1:], z_upper[:-1]):
+        raise ValueError(
+            f"Non-contiguous axial intervals in {path.name}"
+        )
+
+    if (
+        not np.isclose(z_lower[0], ACTIVE_Z_MIN)
+        or not np.isclose(z_upper[-1], ACTIVE_Z_MAX)
+    ):
+        raise ValueError(
+            f"Axial mesh does not cover the active core "
+            f"in {path.name}"
+        )
+
+    if not np.allclose(
+        z_mid, 0.5 * (z_lower + z_upper)
+    ):
+        raise ValueError(
+            f"Inconsistent axial midpoints in {path.name}"
+        )
+
+    if not np.allclose(
+        core_height, z_mid - ACTIVE_Z_MIN
+    ):
+        raise ValueError(
+            f"Inconsistent core-height coordinates in {path.name}"
+        )
+
+    if np.any(fission_rate < 0.0):
+        raise ValueError(
+            f"Negative fission rates in {path.name}"
+        )
+
+    # Recompute and verify the normalization
 
     normalized_power = normalize_integrated_axial_rates(
         fission_rate,
         widths,
     )
-
-    # Optional consistency check with the value already stored by OpenMC.
-    if "normalized_axial_power" in (data.dtype.names or ()):
-        stored = np.asarray(data["normalized_axial_power"][order], dtype=float)
-        max_difference = np.nanmax(np.abs(stored - normalized_power))
-
-        if max_difference > 1.0e-8:
-            print(
-                "WARNING: recomputed OpenMC normalization differs from the "
-                f"stored normalized_axial_power column by up to "
-                f"{max_difference:.3e}."
-            )
-
-    return core_height, normalized_power
-
-
-# =============================================================================
-# OPENMOC
-# =============================================================================
-
-def read_openmoc_profile(path):
-    """
-    Convert the FSR-wise OpenMOC output into an axial power profile.
-
-    FSR fission rates are summed for FSRs sharing the same axial centroid.
-    """
-    data = load_named_csv(path)
-
-    require_columns(
-        data,
-        [
-            "fsr_id",
-            "z_cm",
-            "fission_rate",
-        ],
-        path,
+    max_difference = np.max(
+        np.abs(stored_power - normalized_power)
     )
 
-    z = np.asarray(data["z_cm"], dtype=float)
-    fission_rate = np.asarray(data["fission_rate"], dtype=float)
-
-    finite = np.isfinite(z) & np.isfinite(fission_rate)
-
-    active = (
-        finite
-        & (z >= ACTIVE_Z_MIN)
-        & (z <= ACTIVE_Z_MAX)
-    )
-
-    z = z[active]
-    fission_rate = fission_rate[active]
-
-    if z.size == 0:
+    if max_difference > 1.0e-8:
         raise ValueError(
-            "No OpenMOC FSR centroids were found inside the active core."
+            f"Stored normalization is inconsistent in {path.name}. "
+            f"Maximum difference: {max_difference:.3e}"
         )
 
-    # Group numerically identical axial centroid levels.
-    z_group = np.round(z, decimals=8)
-
-    unique_z, inverse = np.unique(z_group, return_inverse=True)
-
-    axial_fission_rate = np.zeros(unique_z.size, dtype=float)
-    np.add.at(axial_fission_rate, inverse, fission_rate)
-
-    order = np.argsort(unique_z)
-    unique_z = unique_z[order]
-    axial_fission_rate = axial_fission_rate[order]
-
-    if unique_z.size < 2:
-        raise RuntimeError(
-            "\nThe OpenMOC file contains only one active-core axial FSR "
-            f"centroid level (z = {unique_z[0]:g} cm).\n"
-            "That solution does not contain enough independent axial FSR "
-            "information to construct an axial power distribution."
-        )
-
-    widths = infer_bin_widths_from_centers(
-        unique_z,
-        ACTIVE_Z_MIN,
-        ACTIVE_Z_MAX,
+    # Physical axial boundaries
+    z_edges = np.concatenate(
+        ([z_lower[0]], z_upper)
     )
 
-    normalized_power = normalize_integrated_axial_rates(
-        axial_fission_rate,
-        widths,
-    )
-
-    core_height = unique_z - ACTIVE_Z_MIN
-
-    return core_height, normalized_power, widths
-
+    return core_height, normalized_power, z_edges
 
 # =============================================================================
 # MAIN
@@ -321,28 +276,62 @@ def main():
         print(f"OpenMOC: {openmoc_file}")
         print()
 
-        mc_height, mc_power = read_openmc_profile(openmc_file)
-        moc_height, moc_power, moc_widths = read_openmoc_profile(openmoc_file)
+        mc_height, mc_power, mc_edges = read_axial_profile(openmc_file)
+        moc_height, moc_power, moc_edges = read_axial_profile(openmoc_file)
+
+        # Verify that both simulations use the same axial mesh
+        if (
+            mc_edges.shape != moc_edges.shape
+            or not np.allclose(mc_edges, moc_edges)
+        ):
+            raise ValueError(
+                "OpenMC and OpenMOC axial meshes are different."
+            )
 
     except Exception as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         sys.exit(1)
 
     moc_label = openmoc_file.stem
-    prefix = "fsr_fission_"
+    prefix = "axial_power_openmoc_"
     if moc_label.startswith(prefix):
         moc_label = moc_label[len(prefix):]
 
-    print("Axial profile summary")
-    print("---------------------")
-    print(f"OpenMC points : {len(mc_height)}")
-    print(f"OpenMOC levels: {len(moc_height)}")
-    print(
-        "OpenMOC inferred axial widths [cm]: "
-        f"min={moc_widths.min():.6g}, "
-        f"max={moc_widths.max():.6g}"
+    # Generate output filename from the OpenMOC discretization parameters
+    OUTPUT_FILENAME = f"axial_power_{moc_label}.pdf"
+    OUTPUT_PDF = PLOTS_DIR / OUTPUT_FILENAME
+
+    LOG_FILENAME = f"plot_info_{moc_label}.log"
+    OUTPUT_LOG = PLOTS_DIR / LOG_FILENAME
+
+    # Quantitative comparison
+
+    difference = moc_power - mc_power
+    mae = np.mean(np.abs(difference))
+    rmse = np.sqrt(np.mean(difference**2))
+    max_abs_error = np.max(np.abs(difference))
+    max_error_index = np.argmax(np.abs(difference))
+
+    # Export axial profile summary to log file
+
+    log_content = (
+        "Axial profile summary\n"
+        "---------------------\n"
+        f"OpenMC axial intervals : {len(mc_height)}\n"
+        f"OpenMOC axial intervals: {len(moc_height)}\n"
+        f"Axial interval width   : {np.diff(mc_edges).min():.2f} cm\n"
+        f"OpenMC maximum power   : {mc_power.max():.6f}\n"
+        f"OpenMOC maximum power  : {moc_power.max():.6f}\n"
+        "\n"
+        "OpenMOC vs OpenMC\n"
+        "------------------\n"
+        f"MAE                    : {mae:.6e}\n"
+        f"RMSE                   : {rmse:.6e}\n"
+        f"Maximum absolute error : {max_abs_error:.6e}\n"
+        f"Height of maximum error: {mc_height[max_error_index]:.2f} cm\n"
     )
-    print()
+
+    OUTPUT_LOG.write_text(log_content, encoding="utf-8")
 
     fig, ax = plt.subplots(figsize=(7.2, 7.2))
 

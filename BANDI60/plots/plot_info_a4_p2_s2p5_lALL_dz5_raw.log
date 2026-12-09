@@ -1,0 +1,28 @@
+Axial profile summary
+---------------------
+Profile mode           : raw
+OpenMC file            : axial_power_openmc_dz5.csv
+OpenMC axial intervals : 40
+Axial width min / max  : 5 / 5 cm
+OpenMC raw tally sum   : 4.282742685401e-01
+OpenMC maximum plotted : 1.517610231336e-02
+OpenMOC configurations : 3
+Raw values have different solver source normalizations; cross-code errors are not meaningful.
+
+OpenMOC (a4_p2_s2p5_l2p5_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612036254163e+06
+OpenMOC maximum plotted: 5.778500919184e+04
+
+OpenMOC (a4_p2_s2p5_l5_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612036892087e+06
+OpenMOC maximum plotted: 5.850705110205e+04
+
+OpenMOC (a4_p2_s2p5_l8_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612049235622e+06
+OpenMOC maximum plotted: 5.961039428063e+04

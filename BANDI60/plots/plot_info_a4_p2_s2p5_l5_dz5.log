@@ -1,0 +1,14 @@
+Axial profile summary
+---------------------
+OpenMC axial intervals : 40
+OpenMOC axial intervals: 40
+Axial interval width   : 5.00 cm
+OpenMC maximum power   : 1.417419
+OpenMOC maximum power  : 1.451755
+
+OpenMOC vs OpenMC
+------------------
+MAE                    : 3.420654e-02
+RMSE                   : 4.197025e-02
+Maximum absolute error : 1.283550e-01
+Height of maximum error: 197.50 cm
