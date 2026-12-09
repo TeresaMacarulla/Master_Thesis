@@ -6,7 +6,7 @@
 
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=8
+#SBATCH --cpus-per-task=16
 #SBATCH --mem=64G
 
 #SBATCH --time=0-8:00:00
@@ -50,11 +50,11 @@ echo "============================================================"
 
 python -u core_run.py \
     -a 4 \
-    -p 2 \
+    -p 4 \
     -s 0.5 \
-    -l 2.5 \
+    -l 0.5 \
     -t "$SLURM_CPUS_PER_TASK" \
-    -i 1500 \
+    -i 2500 \
     -c 1e-5
 
 

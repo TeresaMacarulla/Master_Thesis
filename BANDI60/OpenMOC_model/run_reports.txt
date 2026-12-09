@@ -90,7 +90,13 @@
 
 # SENSITIVITY AZIMUTAL SPACING: track spacing (-s)
 08/12/2026 python core_run.py -a 4 -p 2 -s 0.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.078790 : FSR 9057592 : track/ segment generation [s] = 1.7698E+01 : total time [s] = 5.6840E+03 
-09/12/2026 python core_run.py -a 4 -p 2 -s 1 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff =  : FSR  : track/ segment generation [s] =  : total time [s] =  
+09/12/2026 python core_run.py -a 4 -p 2 -s 1 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.091680 : FSR 7419192 : track/ segment generation [s] = 1.0527E+01 : total time [s] = 3.5713E+03 
+08/12/2026 python core_run.py -a 4 -p 2 -s 2.5 -l 2.5 -t 8 -i 1500 -c 1e-5 : not converged k_eff = 1.124126 : FSR 3967032 : track/ segment generation [s] = 4.4225E+00 : total time [s] = 1.1954E+03 
 
 
+# =============================================================================
+# FOX 16 CPUs: SEVERAL FSR WITH 5CM SPACING FOR THE ACTIVE CORE
+# =============================================================================
+
+08/12/2026 python core_run.py -a 4 -p 4 -s 0.5 -l 0.5 -t 16 -i 2500 -c 1e-5 : not converged k_eff = 1.078790 : FSR 9057592 : track/ segment generation [s] = 1.7698E+01 : total time [s] = 5.6840E+03 
 
