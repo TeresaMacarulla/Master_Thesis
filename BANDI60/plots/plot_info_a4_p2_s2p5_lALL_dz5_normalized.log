@@ -1,0 +1,42 @@
+Axial profile summary
+---------------------
+Profile mode           : normalized
+OpenMC file            : axial_power_openmc_dz5.csv
+OpenMC axial intervals : 40
+Axial width min / max  : 5 / 5 cm
+OpenMC raw tally sum   : 4.282742685401e-01
+OpenMC maximum plotted : 1.417419016565e+00
+OpenMOC configurations : 3
+
+OpenMOC (a4_p2_s2p5_l2p5_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612036254163e+06
+OpenMOC maximum plotted: 1.433838948538e+00
+OpenMOC vs OpenMC
+MAE                    : 1.651525e-02
+RMSE                   : 2.248125e-02
+Maximum absolute error : 7.910857e-02
+Height of maximum error: 197.50 cm
+
+OpenMOC (a4_p2_s2p5_l5_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612036892087e+06
+OpenMOC maximum plotted: 1.451754643811e+00
+OpenMOC vs OpenMC
+MAE                    : 3.420654e-02
+RMSE                   : 4.197025e-02
+Maximum absolute error : 1.283550e-01
+Height of maximum error: 197.50 cm
+
+OpenMOC (a4_p2_s2p5_l8_dz5)
+---------------------
+OpenMOC axial intervals: 40
+OpenMOC raw tally sum  : 1.612049235622e+06
+OpenMOC maximum plotted: 1.479120934110e+00
+OpenMOC vs OpenMC
+MAE                    : 4.761095e-02
+RMSE                   : 5.890141e-02
+Maximum absolute error : 1.629697e-01
+Height of maximum error: 197.50 cm

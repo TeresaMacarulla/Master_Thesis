@@ -98,5 +98,5 @@
 # FOX 16 CPUs: SEVERAL FSR WITH 5CM SPACING FOR THE ACTIVE CORE
 # =============================================================================
 
-08/12/2026 python core_run.py -a 4 -p 4 -s 0.5 -l 0.5 -t 16 -i 2500 -c 1e-5 : not converged k_eff = 1.078790 : FSR 9057592 : track/ segment generation [s] = 1.7698E+01 : total time [s] = 5.6840E+03 
+09/12/2026 python core_run.py -a 4 -p 4 -s 0.5 -l 0.5 -t 16 -i 2500 -c 1e-5 : converged k_eff = 1.083249 : FSR 9057592 : track/ segment generation [s] = 9.4883E+00 : total time [s] = 1.6560E+04 
 

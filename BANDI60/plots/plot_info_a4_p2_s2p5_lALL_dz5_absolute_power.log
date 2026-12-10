@@ -5,40 +5,40 @@ OpenMC file            : axial_power_openmc_dz5.csv
 OpenMC axial intervals : 40
 Axial width min / max  : 5 / 5 cm
 OpenMC raw tally sum   : 4.282742685401e-01
-OpenMC maximum plotted : 3.543547541414e-04
+OpenMC maximum plotted : 7.087095082827e+00
 OpenMOC configurations : 3
-Assumed total fission power [MW]: 0.01
+Assumed total fission power [MW]: 200
 Constant energy per fission assumed; equal total power imposed for each run.
 
 OpenMOC (a4_p2_s2p5_l2p5_dz5)
 ---------------------
 OpenMOC axial intervals: 40
 OpenMOC raw tally sum  : 1.612036254163e+06
-OpenMOC maximum plotted: 3.584597371345e-04
+OpenMOC maximum plotted: 7.169194742689e+00
 OpenMOC vs OpenMC
-MAE                    : 4.128812e-06
-RMSE                   : 5.620314e-06
-Maximum absolute error : 1.977714e-05
+MAE                    : 8.257624e-02
+RMSE                   : 1.124063e-01
+Maximum absolute error : 3.955428e-01
 Height of maximum error: 197.50 cm
 
 OpenMOC (a4_p2_s2p5_l5_dz5)
 ---------------------
 OpenMOC axial intervals: 40
 OpenMOC raw tally sum  : 1.612036892087e+06
-OpenMOC maximum plotted: 3.629386609527e-04
+OpenMOC maximum plotted: 7.258773219054e+00
 OpenMOC vs OpenMC
-MAE                    : 8.551635e-06
-RMSE                   : 1.049256e-05
-Maximum absolute error : 3.208875e-05
+MAE                    : 1.710327e-01
+RMSE                   : 2.098513e-01
+Maximum absolute error : 6.417750e-01
 Height of maximum error: 197.50 cm
 
 OpenMOC (a4_p2_s2p5_l8_dz5)
 ---------------------
 OpenMOC axial intervals: 40
 OpenMOC raw tally sum  : 1.612049235622e+06
-OpenMOC maximum plotted: 3.697802335276e-04
+OpenMOC maximum plotted: 7.395604670552e+00
 OpenMOC vs OpenMC
-MAE                    : 1.190274e-05
-RMSE                   : 1.472535e-05
-Maximum absolute error : 4.074242e-05
+MAE                    : 2.380548e-01
+RMSE                   : 2.945070e-01
+Maximum absolute error : 8.148484e-01
 Height of maximum error: 197.50 cm

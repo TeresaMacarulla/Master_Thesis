@@ -26,8 +26,8 @@ ACTIVE_Z_MAX = 100.0   # cm
 OPENMC_PATTERN = "axial_power_openmc_*.csv"
 OPENMOC_PATTERN = "axial_power_openmoc_a4_p2_s2p5_l*_dz5.csv"
 
-PROFILE_MODE = "absolute_power"  # "normalized", "raw", or "absolute_power"
-TOTAL_FISSION_POWER_MW = 1e-2  # Set a positive value for absolute_power mode
+PROFILE_MODE = "normalized"  # "normalized", "raw", or "absolute_power"
+TOTAL_FISSION_POWER_MW = 200  # Set a positive value for absolute_power mode
 RAW_LOG_SCALE = True  # False for a linear horizontal axis in raw mode
 
 # =============================================================================
