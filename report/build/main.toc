@@ -1,0 +1,14 @@
+\babel@toc {UKenglish}{}\relax 
+\contentsline {part}{I\hspace {1em}Introduction and Theoretical Background}{1}{part.6}%
+\contentsline {chapter}{\numberline {1}Introduction}{3}{chapter.7}%
+\contentsline {chapter}{\numberline {2}Context and Motivation}{5}{chapter.8}%
+\contentsline {chapter}{\numberline {3}Theoretical Framework}{7}{chapter.9}%
+\contentsline {chapter}{\numberline {4}The BANDI-60 Reactor}{9}{chapter.10}%
+\contentsline {part}{II\hspace {1em}Computational Modelling and Methodology}{11}{part.11}%
+\contentsline {chapter}{\numberline {5}Neutronics Simulations}{13}{chapter.12}%
+\contentsline {chapter}{\numberline {6}Methodology}{15}{chapter.13}%
+\contentsline {part}{III\hspace {1em}Results and Conclusions}{17}{part.14}%
+\contentsline {chapter}{\numberline {7}Results}{19}{chapter.15}%
+\contentsline {chapter}{\numberline {8}Discussion}{21}{chapter.16}%
+\contentsline {chapter}{\numberline {9}Conclusions and Outlook}{23}{chapter.17}%
+\contentsfinish 

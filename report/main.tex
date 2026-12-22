@@ -1,0 +1,209 @@
+% latexmk -pdf -synctex=1 -interaction=nonstopmode -file-line-error main.tex
+
+\documentclass[UKenglish]{uiomasterthesis} 
+\usepackage[T1]{url}\urlstyle{sf}
+\usepackage{babel, csquotes, graphicx, textcomp, uiomasterfp, varioref}
+\usepackage[backend=biber,style=numeric-comp]{biblatex}
+\usepackage[hidelinks, hypertexnames=false]{hyperref}
+
+\title{The title of my thesis}       
+\subtitle{Any short subtitle}         
+\author{Teresa Macarulla Uriarte}                     
+
+\addbibresource{mybib.bib}           
+
+\begin{document}
+\uiomasterfp[dept={Department of Physics},  
+  program={Computational Science: Physics},                        
+  supervisors={Ole Christen Reistad \and William Eivik Olsen},    
+  long]                                  
+
+\frontmatter{}
+\begin{abstract}
+  Here come 3--6 sentences of \LaTeX{}\cite{LaTeX-original} code
+  describing your thesis.
+\end{abstract}
+
+\begin{xabstract}[Sammendrag]               
+  Here comes the abstract in a different language.
+\end{xabstract}
+
+\begin{uioAIdeclaration}
+  Here comes your declaration stating how you have used
+  generative artificial intelligence (AI) in your thesis.
+\end{uioAIdeclaration}
+
+\tableofcontents{}                          
+\listoffigures{}                           
+\listoftables{}                             
+
+\begin{preface}
+  Here comes your preface, including acknowledgments and thanks.
+\end{preface}
+
+\mainmatter{}
+
+%================================================
+% PART I: INTRODUCTION AND BACKGROUND
+%================================================
+
+\part{Introduction and Background}
+
+
+%================================================
+\chapter{Introduction}
+\label{ch:introduction}
+
+
+\section{Background and motivation}
+\label{sec:background}
+
+
+\section{Problem statement}
+\label{sec:statement}
+
+Include research objectives and research questions.
+
+
+\section{Scope and limitations}
+\label{sec:scope}
+
+
+\section{Thesis organisation}
+\label{sec:organisation}
+
+
+%================================================
+\chapter{Context and State of the Art}
+\label{ch:context}
+
+
+\section{Computational approaches to reactor physics}
+\label{sec:computational}
+
+Include introduction to deterministic and stochastic methods for reactor physics simulations. 
+
+
+\section{Previous research}
+\label{sec:previous}
+
+Include existing comparative studies.
+
+
+%================================================
+\chapter{The BANDI-60 Reactor}
+\label{ch:reactor}
+
+
+\section{Description and design characteristics}
+\label{sec:description}
+
+
+\section{Documentations and previous studies}
+\label{sec:documentation}
+
+
+\section{Relevance to the present study}
+\label{sec:relevance}
+
+
+%================================================
+% PART II: THEORETICAL AND MATHEMATICAL FOUNDATION
+%================================================
+
+\part{Theoretical and Mathematical Foundation}
+
+
+%================================================
+\chapter{Fundamentals of Neutron Transport Theory}
+\label{ch:transport}
+
+
+%================================================
+\chapter{Deterministic Neutron Transport: OpenMOC}
+\label{ch:openmoc}
+
+Include the theory in the developers guide and try to fit it into the following structure.
+
+\section{Mathematical foundation of the Methods of Characteristics (MOC)}
+\label{sec:mathematics_moc}
+
+
+\section{Numerical Formuation}
+\label{sec:numerical_moc}
+
+
+\section{Computational implementation in OpenMOC}
+\label{sec:computational_moc}
+
+Include discretization options in OpenMOC.
+
+
+\section{Numerical convergence and source of error}
+\label{sec:convergence_moc}
+
+
+\section{Advantages and limitations}
+\label{sec:advantages_moc}
+
+
+%================================================
+\chapter{Stochastic Neutron Transport: OpenMC}
+\label{ch:openmc}
+
+Include the theory in the developers guide and try to fit it into the following structure.
+
+\section{Mathematical foundation of the Monte Carlo (MC) method}
+\label{sec:mathematics_mc}
+
+
+\section{Statistical Formuation}
+\label{sec:statistical_mc}
+
+
+\section{Computational implementation in OpenMC}
+\label{sec:computational_mc}
+
+
+\section{Statistical uncersainty and convergence}
+\label{sec:convergence_mc}
+
+
+\section{Advantages and limitations}
+\label{sec:advantages_mc}
+
+%================================================
+% PART III: RESULTS AND CONCLUSIONS
+%================================================
+
+\part{Results and Conclusions}
+
+\chapter{Results}
+\label{ch:results}
+
+% Present the results obtained from your computational work.
+
+
+\chapter{Discussion}
+\label{ch:discussion}
+
+% Interpret the results, compare them with existing literature and critically assess their limitations.
+
+
+\chapter{Conclusions and Outlook}
+\label{ch:conclusions}
+
+% Answer the research questions, summarise your contributions and identify future research directions.
+
+%================================================
+% APPENDICES
+%================================================
+
+% \appendix
+
+% \chapter{Additional Simulation Data}
+% \label{app:data}                    
+
+\backmatter{}
+\printbibliography{}
+\end{document}

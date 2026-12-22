@@ -1,0 +1,15 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'build/main.blg'
+[345] biber:340> INFO - === Tue Dec 22, 2026, 13:28:10
+[409] Biber.pm:419> INFO - Reading 'build/main.bcf'
+[661] Biber.pm:979> INFO - Found 1 citekeys in bib section 0
+[714] Biber.pm:4419> INFO - Processing section 0
+[773] Biber.pm:4610> INFO - Looking for bibtex file 'mybib.bib' for section 0
+[777] bibtex.pm:1713> INFO - LaTeX decoding ...
+[798] bibtex.pm:1519> INFO - Found BibTeX data source 'mybib.bib'
+[968] UCollate.pm:68> INFO - Overriding locale 'en-UK' defaults 'variable = shifted' with 'variable = non-ignorable'
+[968] UCollate.pm:68> INFO - Overriding locale 'en-UK' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[968] Biber.pm:4239> INFO - Sorting list 'nty/global//global/global' of type 'entry' with template 'nty' and locale 'en-UK'
+[968] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-UK'
+[971] bbl.pm:660> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[982] bbl.pm:763> INFO - Output to build/main.bbl
