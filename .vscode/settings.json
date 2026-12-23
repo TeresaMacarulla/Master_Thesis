@@ -29,5 +29,15 @@
         }
     ],
 
-    "latex-workshop.view.pdf.viewer": "tab"
+    "latex-workshop.view.pdf.viewer": "tab",
+
+    "cSpell.language": "en-GB",
+
+    "cSpell.words": [
+        "BANDI",
+        "OpenMC",
+        "OpenMOC",
+        "neutronics",
+        "UiO"
+    ]
 }

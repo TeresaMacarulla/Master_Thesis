@@ -1,4 +1,4 @@
-% latexmk -pdf -synctex=1 -interaction=nonstopmode -file-line-error main.tex
+% latexmk -pdf -synctex=1 -interaction=nonstopmode -file-line-error -outdir=build main.tex
 
 \documentclass[UKenglish]{uiomasterthesis} 
 \usepackage[T1]{url}\urlstyle{sf}
@@ -11,6 +11,9 @@
 \author{Teresa Macarulla Uriarte}                     
 
 \addbibresource{mybib.bib}           
+
+% Build once with all chapters. Uncomment the next command for a partial build.
+% \includeonly{chapters/05_openmc}
 
 \begin{document}
 \uiomasterfp[dept={Department of Physics},  
@@ -46,155 +49,30 @@
 %================================================
 % PART I: INTRODUCTION AND BACKGROUND
 %================================================
-
 \part{Introduction and Background}
-
-
+\include{chapters/01_introduction}
+\include{chapters/02_context}
+\include{chapters/03_bandi60}
 %================================================
-\chapter{Introduction}
-\label{ch:introduction}
-
-
-\section{Background and motivation}
-\label{sec:background}
-
-
-\section{Problem statement}
-\label{sec:statement}
-
-Include research objectives and research questions.
-
-
-\section{Scope and limitations}
-\label{sec:scope}
-
-
-\section{Thesis organisation}
-\label{sec:organisation}
-
-
+% PART II: THEORETICAL AND MATHEMATICAL FOUNDATIONS
 %================================================
-\chapter{Context and State of the Art}
-\label{ch:context}
-
-
-\section{Computational approaches to reactor physics}
-\label{sec:computational}
-
-Include introduction to deterministic and stochastic methods for reactor physics simulations. 
-
-
-\section{Previous research}
-\label{sec:previous}
-
-Include existing comparative studies.
-
-
+\part{Theoretical and Mathematical Foundations}
+\include{chapters/04_transport}
+\include{chapters/05_openmc}
+\include{chapters/06_openmoc}
 %================================================
-\chapter{The BANDI-60 Reactor}
-\label{ch:reactor}
-
-
-\section{Description and design characteristics}
-\label{sec:description}
-
-
-\section{Documentations and previous studies}
-\label{sec:documentation}
-
-
-\section{Relevance to the present study}
-\label{sec:relevance}
-
-
+% PART III: Methodology
 %================================================
-% PART II: THEORETICAL AND MATHEMATICAL FOUNDATION
+\part{Methodology}
+\include{chapters/07_modelling}
+\include{chapters/08_simulations}
+\include{chapters/09_settings}
 %================================================
-
-\part{Theoretical and Mathematical Foundation}
-
-
+% PART IV: RESULTS, DISCUSSION AND CONCLUSIONS
 %================================================
-\chapter{Fundamentals of Neutron Transport Theory}
-\label{ch:transport}
-
-
-%================================================
-\chapter{Deterministic Neutron Transport: OpenMOC}
-\label{ch:openmoc}
-
-Include the theory in the developers guide and try to fit it into the following structure.
-
-\section{Mathematical foundation of the Methods of Characteristics (MOC)}
-\label{sec:mathematics_moc}
-
-
-\section{Numerical Formuation}
-\label{sec:numerical_moc}
-
-
-\section{Computational implementation in OpenMOC}
-\label{sec:computational_moc}
-
-Include discretization options in OpenMOC.
-
-
-\section{Numerical convergence and source of error}
-\label{sec:convergence_moc}
-
-
-\section{Advantages and limitations}
-\label{sec:advantages_moc}
-
-
-%================================================
-\chapter{Stochastic Neutron Transport: OpenMC}
-\label{ch:openmc}
-
-Include the theory in the developers guide and try to fit it into the following structure.
-
-\section{Mathematical foundation of the Monte Carlo (MC) method}
-\label{sec:mathematics_mc}
-
-
-\section{Statistical Formuation}
-\label{sec:statistical_mc}
-
-
-\section{Computational implementation in OpenMC}
-\label{sec:computational_mc}
-
-
-\section{Statistical uncersainty and convergence}
-\label{sec:convergence_mc}
-
-
-\section{Advantages and limitations}
-\label{sec:advantages_mc}
-
-%================================================
-% PART III: RESULTS AND CONCLUSIONS
-%================================================
-
-\part{Results and Conclusions}
-
-\chapter{Results}
-\label{ch:results}
-
-% Present the results obtained from your computational work.
-
-
-\chapter{Discussion}
-\label{ch:discussion}
-
-% Interpret the results, compare them with existing literature and critically assess their limitations.
-
-
-\chapter{Conclusions and Outlook}
-\label{ch:conclusions}
-
-% Answer the research questions, summarise your contributions and identify future research directions.
-
+\part{Results, Discussion and Conclusions}
+\include{chapters/10_results}
+\include{chapters/11_conclusions}
 %================================================
 % APPENDICES
 %================================================

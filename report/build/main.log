@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.8.26)  22 DEC 2026 13:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.8.26)  23 DEC 2026 18:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -599,30 +599,30 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'UKenglish'.
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 15.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 18.
  (/usr/share/texmf/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) (build/main.aux)
+) (build/main.aux (build/chapters/01_introduction.aux) (build/chapters/02_context.aux) (build/chapters/03_bandi60.aux) (build/chapters/04_transport.aux) (build/chapters/05_openmc.aux) (build/chapters/06_openmoc.aux) (build/chapters/07_modelling.aux) (build/chapters/08_simulations.aux) (build/chapters/09_settings.aux) (build/chapters/10_results.aux) (build/chapters/11_conclusions.aux))
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 15.
-LaTeX Font Info:    ... okay on input line 15.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -714,69 +714,69 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
  (build/main.bbl)
-Package biblatex Info: Reference section=0 on input line 15.
-Package biblatex Info: Reference segment=0 on input line 15.
-Package hyperref Info: Link coloring OFF on input line 15.
+Package biblatex Info: Reference section=0 on input line 18.
+Package biblatex Info: Reference segment=0 on input line 18.
+Package hyperref Info: Link coloring OFF on input line 18.
  (build/main.out) (build/main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 19.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 19.
+Package hyperref Info: Option `pageanchor' set `false' on input line 22.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 22.
  (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 13.29996pt on input line 19.
-<uio-fp-navn-eng.pdf, id=52, 469.755pt x 123.46124pt>
+(Font)              scaled to size 13.29996pt on input line 22.
+<uio-fp-navn-eng.pdf, id=245, 469.755pt x 123.46124pt>
 File: uio-fp-navn-eng.pdf Graphic file (type pdf)
 <use uio-fp-navn-eng.pdf>
-Package pdftex.def Info: uio-fp-navn-eng.pdf  used on input line 19.
+Package pdftex.def Info: uio-fp-navn-eng.pdf  used on input line 22.
 (pdftex.def)             Requested size: 138.56935pt x 36.41953pt.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 13.29996pt on input line 19.
-<uio-fp-segl.pdf, id=53, 232.87pt x 232.87pt>
+(Font)              scaled to size 13.29996pt on input line 22.
+<uio-fp-segl.pdf, id=246, 232.87pt x 232.87pt>
 File: uio-fp-segl.pdf Graphic file (type pdf)
 <use uio-fp-segl.pdf>
-Package pdftex.def Info: uio-fp-segl.pdf  used on input line 19.
+Package pdftex.def Info: uio-fp-segl.pdf  used on input line 22.
 (pdftex.def)             Requested size: 67.43301pt x 67.43106pt.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 30.3999pt on input line 19.
+(Font)              scaled to size 30.3999pt on input line 22.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc} <./uio-fp-navn-eng.pdf> <./uio-fp-segl.pdf>] [2]
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 18.99994pt on input line 19.
+(Font)              scaled to size 18.99994pt on input line 22.
  [1] [2]
-Package hyperref Info: Option `pageanchor' set `true' on input line 19.
+Package hyperref Info: Option `pageanchor' set `true' on input line 22.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 9.49997pt on input line 23.
+(Font)              scaled to size 9.49997pt on input line 26.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 9.49997pt on input line 23.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 23.
+(Font)              scaled to size 9.49997pt on input line 26.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 26.
  (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 23.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 26.
  (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 23.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 26.
  (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 23.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 26.
  (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 23.
+(Font)              <10.95> on input line 26.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 23.
+(Font)              <8> on input line 26.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 23.
+(Font)              <6> on input line 26.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 10.40245pt on input line 32.
+(Font)              scaled to size 10.40245pt on input line 35.
  [1
 
 
@@ -784,13 +784,13 @@ LaTeX Font Info:    Font shape `T1/phv/m/n' will be
 
 ]
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 19.70294pt on input line 32.
+(Font)              scaled to size 19.70294pt on input line 35.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 19.70294pt on input line 32.
+(Font)              scaled to size 19.70294pt on input line 35.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 23.63593pt on input line 32.
+(Font)              scaled to size 23.63593pt on input line 35.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 23.63593pt on input line 32.
+(Font)              scaled to size 23.63593pt on input line 35.
  [3] [4
 
 ] (build/main.toc
@@ -798,17 +798,17 @@ LaTeX Font Info:    Font shape `T1/phv/m/n' will be
 (Font)              scaled to size 11.39996pt on input line 2.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
 (Font)              scaled to size 11.39996pt on input line 2.
-)
+ [5])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- [5] [6
-
-] (build/main.lof)
+ [6] (build/main.lof)
 \tf@lof=\write6
 \openout6 = `main.lof'.
 
- [7] [8
+ [7
+
+] [8
 
 ] (build/main.lot)
 \tf@lot=\write7
@@ -820,77 +820,167 @@ LaTeX Font Info:    Font shape `T1/phv/b/n' will be
 
 ]
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 10.40245pt on input line 50.
+(Font)              scaled to size 10.40245pt on input line 52.
  [1
 
 ] [2]
-Chapter 1.
-[3
+\openout2 = `chapters/01_introduction.aux'.
 
-] [4
+ (./chapters/01_introduction.tex
+Chapter 1.
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 13.67995pt on input line 8.
+LaTeX Font Info:    Font shape `T1/phv/b/n' will be
+(Font)              scaled to size 13.67995pt on input line 8.
+) [3
+
+
+]
+\openout2 = `chapters/02_context.aux'.
+
+ (./chapters/02_context.tex [4
+
+
+
 
 ]
 Chapter 2.
-[5] [6
+) [5]
+\openout2 = `chapters/03_bandi60.aux'.
+
+ (./chapters/03_bandi60.tex [6
+
+
+
 
 ]
 Chapter 3.
-[7] [8
+) [7] [8
+
+
+
+] [9] [10]
+\openout2 = `chapters/04_transport.aux'.
+
+ (./chapters/04_transport.tex
+Chapter 4.
+) [11
+
 
 ]
-Chapter 4.
-[9] [10
+\openout2 = `chapters/05_openmc.aux'.
 
-] [11] [12]
+ (./chapters/05_openmc.tex [12
+
+
+
+
+]
 Chapter 5.
-[13
 
-] [14
+Overfull \hbox (22.45801pt too wide) in paragraph at lines 4--4
+|\T1/phv/b/n/24.88 Stochastic Neu-tron Trans-port: OpenMC| 
+ []
+
+) [13]
+\openout2 = `chapters/06_openmoc.aux'.
+
+ (./chapters/06_openmoc.tex [14
+
+
+
 
 ]
 Chapter 6.
-[15] [16
+
+Overfull \hbox (24.01723pt too wide) in paragraph at lines 4--4
+|\T1/phv/b/n/24.88 Deterministic Neu-tron Trans-port: Open-
+ []
+
+) [15] [16
+
+
 
 ] [17] [18]
-Chapter 7.
-[19
+\openout2 = `chapters/07_modelling.aux'.
 
-] [20
+ (./chapters/07_modelling.tex
+Chapter 7.
+) [19
+
+
+]
+\openout2 = `chapters/08_simulations.aux'.
+
+ (./chapters/08_simulations.tex [20
+
+
+
 
 ]
 Chapter 8.
-[21] [22
+) [21]
+\openout2 = `chapters/09_settings.aux'.
+
+ (./chapters/09_settings.tex [22
+
+
+
 
 ]
 Chapter 9.
-[23] [24
+) [23] [24
 
-] [25
 
-] (build/main.aux)
+
+] [25] [26]
+\openout2 = `chapters/10_results.aux'.
+
+ (./chapters/10_results.tex
+Chapter 10.
+) [27
+
+
+]
+\openout2 = `chapters/11_conclusions.aux'.
+
+ (./chapters/11_conclusions.tex [28
+
+
+
+
+]
+Chapter 11.
+) [29] [30
+
+
+
+] [31
+
+] (build/main.aux (build/chapters/01_introduction.aux) (build/chapters/02_context.aux) (build/chapters/03_bandi60.aux) (build/chapters/04_transport.aux) (build/chapters/05_openmc.aux) (build/chapters/06_openmoc.aux) (build/chapters/07_modelling.aux) (build/chapters/08_simulations.aux) (build/chapters/09_settings.aux) (build/chapters/10_results.aux) (build/chapters/11_conclusions.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 6D5CEFEB690A7DBC9986A45994ACA6DC;1927.
+(rerunfilecheck)             Checksum: 6040E87D497C77679AEFAA20EB1E6F57;12268.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 21924 strings out of 476182
- 384451 string characters out of 5795595
- 1930975 words of memory out of 5000000
- 43567 multiletter control sequences out of 15000+600000
- 630606 words of font info for 80 fonts, out of 8000000 for 9000
+ 22359 strings out of 476182
+ 396402 string characters out of 5795595
+ 1940975 words of memory out of 5000000
+ 43868 multiletter control sequences out of 15000+600000
+ 635072 words of font info for 83 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  87i,12n,93p,542b,2383s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on build/main.pdf (41 pages, 194546 bytes).
+Output written on build/main.pdf (47 pages, 207954 bytes).
 PDF statistics:
- 311 PDF objects out of 1000 (max. 8388607)
- 239 compressed objects within 3 object streams
- 57 named destinations out of 1000 (max. 500000)
- 107 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 638 PDF objects out of 1000 (max. 8388607)
+ 509 compressed objects within 6 object streams
+ 111 named destinations out of 1000 (max. 500000)
+ 491 words of extra memory for PDF output out of 10000 (max. 10000000)
 
